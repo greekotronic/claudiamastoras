@@ -3,6 +3,7 @@ titel: Geburtsvorbereitung mit Hypnose
 adresse: geburtsvorbereitung
 seo_titel: Geburtsvorbereitung mit Hypnose Köln – Hypnobirthing | Claudia Mastoras
 seo_beschreibung: Geburtsvorbereitung mit Hypnose in Köln – Hypnobirthing als Einzel- oder Gruppenkurs. Claudia Mastoras hat ihre beiden Töchter selbst mit Hypnobirthing geboren.
+leistung: Geburtsvorbereitung mit Hypnose (Hypnobirthing)
 sektionen:
   - typ: hero_seite
     etikett: Hypnobirthing Köln

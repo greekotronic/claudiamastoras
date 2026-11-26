@@ -3,6 +3,7 @@ titel: Stress & Erschöpfung
 adresse: stress-management
 seo_titel: Stress & Erschöpfung | Hypnose Köln – Claudia Mastoras
 seo_beschreibung: Stress, Erschöpfung, Gedankenkarussell? Claudia Mastoras begleitet dich mit Hypnose und Coaching in Köln und online – tief und nachhaltig.
+leistung: Hypnose und Coaching bei Stress und Erschöpfung
 sektionen:
   - typ: hero_seite
     etikett: Hypnose & Coaching Köln
@@ -46,10 +47,10 @@ sektionen:
         text: Nervosität, Herzklopfen, das Gefühl, permanent unter Strom zu stehen. Tiefe Entspannung in der Hypnose hilft deinem Nervensystem, wieder herunterzufahren.
   - typ: kennzahlen
     zahlen:
-      - zahl: 10+
-        text: Jahre Erfahrung
-      - zahl: 500+
-        text: Klienten begleitet
+      - zahl: seit 2017
+        text: Hypnose & Coaching
+      - zahl: "20"
+        text: Jahre Arbeit mit Menschen
       - zahl: 2–6
         text: Sitzungen empfohlen
       - zahl: "5.0"

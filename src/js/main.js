@@ -17,11 +17,12 @@ if (menu && burger) {
 // FAQ aufklappen
 document.querySelectorAll(".faq-question").forEach((btn) => {
   btn.addEventListener("click", () => {
-    const item = btn.parentElement;
+    const item = btn.closest(".faq-item");
     const war = item.classList.contains("open");
     item.parentElement.querySelectorAll(".faq-item").forEach((i) => {
       i.classList.remove("open");
-      i.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+      const b = i.querySelector(".faq-question");
+      if (b) b.setAttribute("aria-expanded", "false");
     });
     if (!war) {
       item.classList.add("open");

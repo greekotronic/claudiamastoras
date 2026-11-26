@@ -43,21 +43,21 @@ sektionen:
         text: Alte Muster, emotionale Blockaden, Energiearbeit – für alle, die tiefer gehen möchten.
         link: /energiearbeit/
   - typ: ueber_teaser
-    bild: /bilder/claudia-lachend.webp
-    bild_alt: Claudia Mastoras, Hypnosecoach in Köln
+    bild: /bilder/claudia-portrait.webp
+    bild_alt: Portrait von Claudia Mastoras, Hypnosecoach in Köln
     etikett: Über Claudia
     titel: |-
       Heilung beginnt
       dort, wo *Worte*
       aufhören.
     text: |-
-      <p>Claudia Mastoras ist zertifizierte Hypnosecoach und Energiepraktikerin in Köln. Seit Jahren begleitet sie Menschen dabei, alte Muster loszulassen, die das Leben schwer machen – durch Hypnose, Emotionscode und Energiearbeit.</p>
+      <p>Claudia Mastoras ist zertifizierter OMNI Hypnosecoach, Energiepraktikerin und staatlich anerkannte Heilerziehungspflegerin. Seit 2017 begleitet sie Menschen dabei, alte Muster loszulassen, die das Leben schwer machen – durch Hypnose, Emotionscode und Energiearbeit.</p>
       <p>Ihre Arbeit verbindet moderne Coaching-Methoden mit tiefem energetischem Verständnis – immer individuell, immer auf Augenhöhe.</p>
     zahlen:
-      - zahl: 10+
-        text: Jahre Erfahrung
-      - zahl: 500+
-        text: Zufriedene Klienten
+      - zahl: "20"
+        text: Jahre Arbeit mit Menschen
+      - zahl: seit 2017
+        text: Hypnose & Coaching
       - zahl: "2"
         text: Standorte
     button:

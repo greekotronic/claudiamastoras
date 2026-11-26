@@ -5,11 +5,11 @@
   <div class="faq-list">
     {%- for f in s.fragen %}
     <div class="faq-item reveal">
-      <button class="faq-question" aria-expanded="false">
-        <h3>{{ f.frage }}</h3>
-        <span class="faq-icon">+</span>
-      </button>
-      <div class="faq-answer">{{ f.antwort | absaetze | safe }}</div>
+      <h3><button class="faq-question" aria-expanded="false" aria-controls="faq-{{ s.anker or 'f' }}-{{ loop.index }}">
+        <span class="faq-question-text">{{ f.frage }}</span>
+        <span class="faq-icon" aria-hidden="true">+</span>
+      </button></h3>
+      <div class="faq-answer" id="faq-{{ s.anker or 'f' }}-{{ loop.index }}">{{ f.antwort | absaetze | safe }}</div>
     </div>
     {%- endfor %}
   </div>

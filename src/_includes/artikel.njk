@@ -1,0 +1,55 @@
+---
+layout: base.njk
+trennlinien: false
+---
+{%- from "makros.njk" import bild as bildBox -%}
+<article class="artikel">
+  <header class="artikel-kopf">
+    <div class="section-label">Ratgeber</div>
+    <h1>{{ titel | em | safe }}</h1>
+    <p class="artikel-meta">
+      Von <a href="/ueber-mich/" rel="author">{{ site.name }}</a>, Hypnosecoach in Köln ·
+      <time datetime="{{ datum | datumIso }}">{{ datum | datumDe }}</time>
+      {%- if aktualisiert %} · aktualisiert am <time datetime="{{ aktualisiert | datumIso }}">{{ aktualisiert | datumDe }}</time>{% endif %}
+    </p>
+    {%- if seo_beschreibung %}<p class="artikel-lead">{{ seo_beschreibung }}</p>{% endif %}
+  </header>
+  {%- if bild %}
+  <div class="artikel-bild">{{ bildBox(bild, bild_alt, "artikel-bild-box", "", true) }}</div>
+  {%- endif %}
+  <div class="artikel-text prose">
+    {{ content | safe }}
+  </div>
+  <aside class="autorin">
+    <img src="/bilder/claudia-portrait.webp" alt="Claudia Mastoras" width="96" height="144" loading="lazy">
+    <div>
+      <div class="autorin-label">Über die Autorin</div>
+      <p><strong>{{ site.name }}</strong> ist zertifizierter OMNI Hypnosecoach und staatlich anerkannte Heilerziehungspflegerin. In ihrer Praxis in Köln Lindenthal und online begleitet sie Menschen mit Hypnose, Coaching und Energiearbeit.</p>
+      <a href="/ueber-mich/">Mehr über Claudia →</a>
+    </div>
+  </aside>
+</article>
+{%- set weitere = collections.ratgeber | weitere(page.url, 3) %}
+{%- if weitere.length %}
+<section class="sec bg-warm">
+  <div class="section-label">Weiterlesen</div>
+  <div class="artikel-grid">
+    {%- for a in weitere %}
+    <a class="artikel-karte" href="{{ a.url }}">
+      <time datetime="{{ a.data.datum | datumIso }}">{{ a.data.datum | datumDe }}</time>
+      <h3>{{ a.data.titel }}</h3>
+      <p>{{ a.data.seo_beschreibung }}</p>
+      <span class="entry-link">Lesen <span class="entry-arrow">→</span></span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+<section class="final-cta bg-dark">
+  <div class="final-cta-inner reveal">
+    <div class="section-label zentriert">Bereit?</div>
+    <h2>Lust, es <em>selbst zu erleben?</em></h2>
+    <p>Im kostenlosen Erstgespräch klären wir, ob Hypnose für dein Anliegen passt.</p>
+    <a href="{{ '' | ziel(site) }}" class="btn-gold">Erstgespräch buchen</a>
+  </div>
+</section>

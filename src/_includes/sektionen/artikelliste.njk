@@ -1,0 +1,21 @@
+{%- from "makros.njk" import etikett -%}
+<section class="sec bg-cream"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  {%- if s.titel %}{% set tag = "h1" if istErste else "h2" %}<{{ tag }} class="h2 reveal">{{ s.titel | em | safe }}</{{ tag }}>{% endif %}
+  {%- if s.text %}<p class="lead reveal">{{ s.text }}</p>{% endif %}
+  {%- set liste = collections.ratgeber %}
+  {%- if liste.length %}
+  <div class="artikel-grid">
+    {%- for a in liste %}{% if not s.anzahl or loop.index <= s.anzahl %}
+    <a class="artikel-karte reveal" href="{{ a.url }}">
+      <time datetime="{{ a.data.datum | datumIso }}">{{ a.data.datum | datumDe }}</time>
+      <h3>{{ a.data.titel }}</h3>
+      <p>{{ a.data.seo_beschreibung }}</p>
+      <span class="entry-link">Lesen <span class="entry-arrow">→</span></span>
+    </a>
+    {%- endif %}{% endfor %}
+  </div>
+  {%- else %}
+  <p class="lead">Bald findest du hier die ersten Artikel.</p>
+  {%- endif %}
+</section>

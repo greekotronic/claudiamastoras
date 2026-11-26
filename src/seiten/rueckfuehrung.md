@@ -3,6 +3,7 @@ titel: Rückführung
 adresse: rueckfuehrung-reinkarnation-durch-hypnose
 seo_titel: Rückführung – Reinkarnation durch Hypnose | Claudia Mastoras Köln
 seo_beschreibung: Rückführung mit Hypnose bei Claudia Mastoras in Köln und online – für Menschen, die frühere Leben erkunden und Themen aus einem größeren Zusammenhang verstehen möchten.
+leistung: Rückführung mit Hypnose
 sektionen:
   - typ: hero_seite
     etikett: Reinkarnation durch Hypnose

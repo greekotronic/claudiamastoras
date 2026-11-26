@@ -3,7 +3,7 @@ titel: Über Claudia
 adresse: ueber-mich
 seo_titel: Über Claudia Mastoras – Hypnosecoach & Energiepraktikerin Köln
 seo_beschreibung: Claudia Mastoras ist Hypnosecoach und Energiepraktikerin in Köln. Lerne ihre Geschichte kennen – vom ersten Hypnose-Erlebnis bis zu zwei Hypnobirthing-Geburten.
-teilen_bild: /bilder/claudia-lachend.webp
+teilen_bild: /bilder/claudia-portrait.webp
 sektionen:
   - typ: hero_person
     etikett: Hypnosecoach & Energiepraktikerin · Köln
@@ -13,8 +13,8 @@ sektionen:
       *sich selbst* zu finden.
     text: Meine Arbeit beginnt dort, wo Worte aufhören. Mit Hypnose, Coaching und Energiearbeit begleite ich Menschen in Köln und online dabei, alte Muster loszulassen und ein Leben zu leben, das sich wirklich stimmig anfühlt.
     zitat: „Claudias Fähigkeit ist es, dich aufzuwecken – bewusst, unbewusst und energetisch – in ein ausgeglichenes, leichtes und glückliches Leben.“
-    bild: /bilder/claudia-flipchart.webp
-    bild_alt: Claudia Mastoras – Hypnosecoach Köln
+    bild: /bilder/claudia-portrait.webp
+    bild_alt: Portrait von Claudia Mastoras, Hypnosecoach in Köln
     button1:
       text: Termin buchen
       link: buchen
@@ -31,8 +31,8 @@ sektionen:
         titel: Hypnobirthing
         text: Zwei Hausgeburten. Kaum Schmerzen.
       - icon: 🎓
-        titel: Ausbildung & Praxis
-        text: Hypnosecoach, Energiepraktikerin, Coaching
+        titel: Seit 2017
+        text: OMNI Hypnosecoach, Energiearbeit, Coaching
       - icon: 📻
         titel: Radio Regenbogen
         text: Tausende Menschen live in Hypnose
@@ -65,6 +65,52 @@ sektionen:
         text2: |-
           <p>Claudia wurde Hypnobirthing-Coach und Geburtsvorbereitungskursleiterin. Von da an war sie im Hypnose-Thema voll drin – und stieg tiefer und tiefer ein. Coaching. Energiearbeit. Emotionscode. Stressmanagement. Abnehmen. Rückführung.</p>
           <p>Heute begleitet sie Menschen in Köln und online dabei, ihr eigenes Erwachen zu erleben – auf ihre ganz eigene Weise.</p>
+  - typ: werdegang
+    anker: werdegang
+    etikett: Ausbildungen & Werdegang
+    titel: Claudias *Qualifikationen*
+    text: Eine Übersicht über Claudias Ausbildungen, Zertifizierungen und Stationen.
+    eintraege:
+      - zeit: September 2024
+        titel: Raucherentwöhnung mit Organsprachetherapie
+      - zeit: Februar 2023
+        titel: Rückführung in vergangene Leben mit Hypnose nach Karen E. Wells
+        link: /rueckfuehrung-reinkarnation-durch-hypnose/
+      - zeit: Mai 2022
+        titel: EmotionsCode nach Bradley Nelson
+      - zeit: Oktober 2021
+        titel: Exklusiv-Interview und Live-Hypnose bei Radio Regenbogen
+        link: https://www.regenbogen.de/nachrichten/magazin/20211015/abnehmen-nur-durch-hypnose
+      - zeit: April 2021
+        titel: Energetische Wirbelsäulenaufrichtung
+        link: /energiearbeit/
+      - zeit: September 2020
+        titel: Pranic Healing, Energiearbeit
+        link: /energiearbeit/
+      - zeit: April 2020
+        titel: Gründung der Gesundheitswerkstatt
+        link: http://gwgesund.de/
+      - zeit: Februar 2020
+        titel: Hypnoslim – Abnehmen beginnt im Kopf
+        link: /abnehmen-mit-hypnose/
+      - zeit: Juli 2019
+        titel: Chakra-Hypnose
+        link: /energiearbeit/
+      - zeit: März 2019
+        titel: Zertifizierte Soul & Parts Therapeutin
+      - zeit: April 2018
+        titel: Zertifizierter OMNI Hypnosecoach
+      - zeit: Oktober 2017
+        titel: Kursleiterin für mentale Geburtsvorbereitung (Hypnobirthing)
+        link: /geburtsvorbereitung/
+      - zeit: 2012 und 2016
+        titel: Geburten ihrer beiden Töchter
+      - zeit: 2006 bis 2020
+        titel: Verschiedene Stellen in sozialpädagogischen und therapeutischen Bereichen
+      - zeit: "2006"
+        titel: Ausbildung zur staatlich anerkannten Heilerziehungspflegerin
+      - zeit: "1984"
+        titel: Geboren in Lörrach
   - typ: werte
     titel: |-
       Was Claudia

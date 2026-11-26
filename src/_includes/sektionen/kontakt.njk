@@ -1,0 +1,46 @@
+{%- from "makros.njk" import etikett, button -%}
+{%- set adresse = site.strasse + ", " + site.plz + " " + site.ort -%}
+<section class="sec bg-warm"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="contact-grid">
+    <div class="prose reveal">
+      {%- if s.etikett %}<div class="section-label">{{ s.etikett }}</div>{% endif %}
+      {%- if s.titel %}{% set tag = "h1" if istErste else "h2" %}<{{ tag }} class="h2">{{ s.titel | em | safe }}</{{ tag }}>{% endif %}
+      {{ s.text | richtext | safe }}
+      <ul class="contact-list">
+        <li><span class="ci-icon" aria-hidden="true">📞</span><div><h3>Telefon</h3><a href="tel:{{ site.telefon | tel }}">{{ site.telefon }}</a></div></li>
+        {%- if site.email %}<li><span class="ci-icon" aria-hidden="true">✉️</span><div><h3>E-Mail</h3><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></li>{% endif %}
+        <li><span class="ci-icon" aria-hidden="true">📍</span><div><h3>Praxis</h3><p>{{ adresse }}{% if site.praxis_hinweis %}<br>{{ site.praxis_hinweis }}{% endif %}</p></div></li>
+        {%- if site.erreichbarkeit %}<li><span class="ci-icon" aria-hidden="true">🕐</span><div><h3>Erreichbarkeit</h3><p>{{ site.erreichbarkeit }}</p></div></li>{% endif %}
+        {%- if s.anfahrt %}<li><span class="ci-icon" aria-hidden="true">🚋</span><div><h3>Anfahrt</h3><p>{{ s.anfahrt | em | safe }}</p></div></li>{% endif %}
+      </ul>
+      <div class="contact-buttons">
+        <a class="btn-gold" href="{{ '' | ziel(site) }}"{% if '' | ziel(site) | extern %} target="_blank" rel="noopener"{% endif %}>{{ site.buchung_text }}</a>
+        <a class="btn-secondary" href="https://www.google.com/maps/dir/?api=1&destination={{ adresse | urlencode }}" target="_blank" rel="noopener">Route planen</a>
+      </div>
+    </div>
+    {%- if s.formular %}
+    <div class="form-card reveal reveal-delay-1">
+      <h3>Nachricht schreiben</h3>
+      <p>{{ s.formular_text or "Schreib mir kurz, worum es geht – ich melde mich so bald wie möglich bei dir." }}</p>
+      {%- if site.formular_key %}
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="{{ site.formular_key }}">
+        <input type="hidden" name="subject" value="Neue Anfrage über claudiamastoras.de">
+        <input type="hidden" name="from_name" value="Website claudiamastoras.de">
+        <input type="hidden" name="redirect" value="{{ site.url }}/danke/">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="feld"><label for="k-name">Name *</label><input id="k-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="feld"><label for="k-mail">E-Mail *</label><input id="k-mail" name="email" type="email" autocomplete="email" required></div>
+        <div class="feld"><label for="k-tel">Telefon (optional)</label><input id="k-tel" name="telefon" type="tel" autocomplete="tel"></div>
+        <div class="feld"><label for="k-msg">Deine Nachricht *</label><textarea id="k-msg" name="message" required></textarea></div>
+        <label class="check"><input type="checkbox" name="datenschutz" value="ja" required><span>Ich habe die <a href="/datenschutz/">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Beantwortung der Anfrage einverstanden. *</span></label>
+        <button type="submit" class="btn-primary">Nachricht senden</button>
+        <p class="form-hinweis">Bitte schreib hier keine ausführlichen Gesundheitsinformationen – Details besprechen wir persönlich.</p>
+      </form>
+      {%- else %}
+      <p><strong>Das Kontaktformular ist noch nicht aktiviert.</strong> Bis dahin erreichst du mich per <a href="mailto:{{ site.email }}">E-Mail</a> oder telefonisch unter <a href="tel:{{ site.telefon | tel }}">{{ site.telefon }}</a>.</p>
+      {%- endif %}
+    </div>
+    {%- endif %}
+  </div>
+</section>

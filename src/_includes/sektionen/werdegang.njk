@@ -1,0 +1,17 @@
+{%- from "makros.njk" import etikett -%}
+<section class="sec bg-cream"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  {%- if s.titel %}<h2 class="h2 schmal reveal">{{ s.titel | em | safe }}</h2>{% endif %}
+  {%- if s.text %}<p class="lead reveal">{{ s.text }}</p>{% endif %}
+  <ol class="cv-list">
+    {%- for e in s.eintraege %}
+    <li class="cv-item reveal">
+      <span class="cv-zeit">{{ e.zeit }}</span>
+      <span class="cv-titel">
+        {%- if e.link %}<a href="{{ e.link }}"{% if e.link | extern %} target="_blank" rel="noopener"{% endif %}>{{ e.titel }}</a>{% else %}{{ e.titel }}{% endif %}
+        {%- if e.zusatz %}<small>{{ e.zusatz }}</small>{% endif %}
+      </span>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>

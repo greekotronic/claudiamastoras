@@ -14,7 +14,7 @@
 {#- Bild oder Platzhalter -#}
 {% macro bild(src, alt, klasse, platzhalter, sofort) -%}
 <div class="{{ klasse }}">
-  {%- if src %}<img src="{{ src }}" alt="{{ alt }}" loading="{{ 'eager' if sofort else 'lazy' }}">
+  {%- if src %}<img src="{{ src }}" alt="{{ alt }}" {{ src | bildmass | safe }} decoding="async" loading="{{ 'eager' if sofort else 'lazy' }}">
   {%- else %}<span class="platzhalter-text">{{ platzhalter or "Foto folgt" }}</span>{% endif %}
 </div>
 {%- endmacro %}

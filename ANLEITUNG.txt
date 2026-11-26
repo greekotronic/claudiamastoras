@@ -1,0 +1,284 @@
+ANLEITUNG – NEUE WEBSITE CLAUDIAMASTORAS.DE
+============================================
+
+Die neue Website besteht aus vier Teilen:
+
+  Eleventy        baut aus den Vorlagen die fertigen Seiten
+  GitHub          speichert alle Dateien
+  Cloudflare      stellt die Seite ins Internet (kostenlos)
+  Pages CMS       Editor, mit dem Claudia Inhalte ändert (kostenlos)
+
+Laufende Kosten: 0 Euro
+Einmalig: TidyCal, 29 Dollar
+
+
+--------------------------------------------
+1. WAS LIEGT WO?
+--------------------------------------------
+
+src/seiten/
+  Jede Datei ist eine Seite.
+  Bearbeitet Claudia über den Editor.
+
+src/ratgeber/
+  Jede Datei ist ein Ratgeber-Artikel.
+  Bearbeitet Claudia über den Editor unter "Ratgeber".
+
+src/_data/site.yml
+  Einstellungen: Telefon, Adresse, Buchungslink, Menü, Fußzeile.
+  Bearbeitet Claudia im Editor unter "Einstellungen".
+
+src/bilder/
+  Fotos. Claudia lädt sie direkt im Editor hoch.
+
+src/_includes/sektionen/
+  Die 27 Bausteine (Kopfbereich, Preise, Fragen usw.).
+  Bearbeitet Elias in VS Code.
+
+src/css/style.css
+  Design. Die Farben stehen ganz oben. Bearbeitet Elias.
+
+.pages.yml
+  Legt fest, was Claudia im Editor sieht. Bearbeitet Elias.
+
+src/_redirects
+  Weiterleitungen von alten WordPress-Adressen. Bearbeitet Elias.
+
+Die Adressen der wichtigsten Seiten bleiben gleich
+(z. B. /stress-management/ und /abnehmen-mit-hypnose/),
+damit die Google-Platzierungen erhalten bleiben.
+
+
+--------------------------------------------
+2. EINMALIGE EINRICHTUNG (ELIAS)
+--------------------------------------------
+
+SCHRITT A – Auf dem eigenen Rechner testen
+
+  1. ZIP entpacken und den Ordner in VS Code öffnen.
+  2. Im Terminal eingeben:
+       npm install
+       npm start
+  3. Im Browser öffnen: http://localhost:8080
+     Änderungen sind sofort sichtbar.
+
+
+SCHRITT B – GitHub
+
+  1. Auf github.com ein PRIVATES Repository anlegen,
+     z. B. "claudiamastoras-website".
+  2. Den Projektordner hochladen
+     (in VS Code: "Publish to GitHub", oder mit GitHub Desktop).
+
+
+SCHRITT C – Cloudflare Pages
+
+  1. Kostenloses Konto auf cloudflare.com anlegen.
+  2. Workers & Pages -> Create -> Reiter "Pages" -> Connect to Git
+  3. Das Repository auswählen und eintragen:
+       Build command:            npm run build
+       Build output directory:   _site
+  4. Nach etwa 1 Minute ist die Seite unter einer
+     Adresse wie "...pages.dev" erreichbar.
+     HIER ZUERST ALLES PRÜFEN.
+  5. Ab jetzt wird die Seite bei jeder Änderung automatisch neu gebaut.
+
+
+SCHRITT D – Domain umstellen (erst wenn alles fertig ist!)
+
+  1. In Cloudflare: "Add a domain" -> claudiamastoras.de
+     Cloudflare übernimmt die bestehenden DNS-Einträge.
+  2. ACHTUNG E-MAIL: Läuft Claudias E-Mail über Strato, müssen
+     die MX-Einträge in Cloudflare genau übernommen sein.
+     Sonst kommen keine E-Mails mehr an!
+  3. Bei Strato die Nameserver auf die zwei Nameserver ändern,
+     die Cloudflare anzeigt.
+  4. In Cloudflare Pages unter "Custom domains" eintragen:
+       claudiamastoras.de
+       www.claudiamastoras.de
+  5. Die Domain bleibt bei Strato. Das WordPress-Hosting kann
+     danach gekündigt werden.
+
+
+SCHRITT E – Zugang für Claudia
+
+  1. Claudia legt ein kostenloses Konto auf github.com an.
+  2. Elias lädt sie ein: im Repository
+     Settings -> Collaborators -> Add people
+  3. Claudia meldet sich auf app.pagescms.org mit GitHub an
+     und wählt das Repository aus.
+
+
+SCHRITT F – Kontaktformular aktivieren (kostenlos)
+
+  1. Auf web3forms.com Claudias E-Mail-Adresse eintragen
+     ("Create your Access Key"). Ein Konto ist nicht nötig.
+  2. Den Access Key aus der E-Mail kopieren.
+  3. Im Editor: Einstellungen -> Kontaktformular-Schlüssel
+     -> einfügen -> Save.
+  4. Ab dann erscheint auf der Kontaktseite das Formular.
+     Anfragen kommen per E-Mail bei Claudia an.
+     Kostenlos sind 250 Anfragen pro Monat.
+  5. Web3Forms in die Datenschutzerklärung aufnehmen.
+
+
+SCHRITT G – Besucherstatistik (optional, ohne Cookies)
+
+  In Cloudflare: Workers & Pages -> claudiamastoras
+  -> Metrics -> "Web Analytics" aktivieren.
+  Das funktioniert ohne Cookies, deshalb braucht es
+  kein Cookie-Banner.
+
+
+--------------------------------------------
+3. TIDYCAL STATT VCITA
+--------------------------------------------
+
+  1. TidyCal "Individual Lifetime" kaufen
+     (einmalig 29 Dollar, über AppSumo).
+  2. Terminarten anlegen, zum Beispiel:
+       - Kostenloses Erstgespräch
+       - Hypnosesitzung (320 Euro)
+       - 3er-Paket (860 Euro)
+       - Energyclearing (150 Euro)
+       - Geburtsvorbereitung
+       - Rückführung
+  3. Den Link zur TidyCal-Buchungsseite im Editor eintragen:
+     Einstellungen -> Buchungslink
+     Dann führen ALLE "Termin buchen"-Buttons dorthin.
+  4. In der Datei src/_redirects die Zeile mit
+     /termin-vereinbaren/ auf den richtigen Link ändern.
+  5. TidyCal in die Datenschutzerklärung aufnehmen.
+  6. vcita erst kündigen, wenn die neue Seite online ist
+     und eine Testbuchung geklappt hat.
+
+
+--------------------------------------------
+4. SO ARBEITET CLAUDIA IM EDITOR
+--------------------------------------------
+
+TEXT ÄNDERN
+  Seiten -> Seite öffnen -> Abschnitt aufklappen -> ändern -> Save
+  Nach etwa 1 Minute ist die Änderung online.
+
+ÜBERSCHRIFTEN
+  *Wort* (mit Sternchen) = das Wort wird kursiv und farbig.
+  Neue Zeile im Feld = Zeilenumbruch auf der Seite.
+
+BUTTONS
+  Link leer lassen oder "buchen" eintragen
+    -> führt zur Terminbuchung.
+  #preise eintragen
+    -> springt zum Abschnitt mit der Sprungmarke "preise".
+
+NEUE ANGEBOTSSEITE ANLEGEN
+  1. Seiten -> "Add an entry"
+  2. Seitenname und Adresse eintragen,
+     z. B. Adresse: hypnose-raucherentwoehnung
+  3. Abschnitte hinzufügen. Bewährter Aufbau:
+       Kopfbereich Angebotsseite
+       Text + Karten
+       Methode
+       Preise
+       Häufige Fragen
+       Abschluss "Bereit?"
+  4. Zum Ausprobieren "Entwurf" anhaken.
+     Dann ist die Seite noch nicht online.
+  5. Danach unter Einstellungen -> Hauptmenü (oder Fußzeile)
+     einen Link auf /hypnose-raucherentwoehnung/ setzen.
+
+BILDER
+  In jedem Bildfeld direkt hochladen.
+  Vorher möglichst verkleinern: höchstens ca. 1600 Pixel breit,
+  als .jpg oder .webp.
+
+REIHENFOLGE
+  Abschnitte lassen sich verschieben, löschen und duplizieren.
+
+NEUEN RATGEBER-ARTIKEL SCHREIBEN
+  1. Ratgeber -> "Add an entry"
+  2. Überschrift, Adresse und Datum eintragen.
+  3. Kurzbeschreibung schreiben (2 Sätze). Sie erscheint
+     in der Übersicht und bei Google.
+  4. Den Text ins Feld "Text" schreiben.
+     Zwischenüberschriften als "Überschrift 2" formatieren.
+  5. Save. Der Artikel erscheint automatisch unter /ratgeber/.
+  Autorin, Datum und Infobox über Claudia werden
+  automatisch ergänzt.
+
+
+--------------------------------------------
+5. VOR DEM LIVEGANG ERLEDIGEN
+--------------------------------------------
+
+[ ] TidyCal-Buchungslink eintragen
+    (der jetzige Link ist nur ein Platzhalter)
+
+[ ] Echte Google-Bewertungen statt der Platzhalter einsetzen
+    (Startseite: Bewertungs-Streifen, Stress-Seite: Kundenstimmen).
+    Keine ausgedachten Bewertungen verwenden!
+
+[ ] Zahlen prüfen: "5.0 Google Bewertung" stimmt?
+
+[ ] Kontaktformular aktivieren (Web3Forms, siehe Schritt F)
+
+[ ] Erreichbarkeit eintragen (Einstellungen -> Erreichbarkeit)
+
+[ ] Ablauf & Kosten: Zahlungsweise und Absage-Regel ergänzen
+    (dort stehen Platzhalter mit [BITTE ERGÄNZEN])
+
+[ ] Beispielartikel im Ratgeber von Claudia lesen und anpassen
+
+[ ] Startseite: Welche vier Tätigkeitsbereiche sollen gezeigt werden?
+
+[ ] Bildnachweis für das Portrait klären (Fotograf)
+
+[ ] Impressum vervollständigen
+    (E-Mail, Steuer-Angaben, Berufsbezeichnung)
+
+[ ] Datenschutzerklärung einsetzen
+    (muss erwähnen: Cloudflare, TidyCal, Web3Forms, YouTube-Links.
+    Google Fonts werden NICHT mehr von Google geladen.)
+
+[ ] Fotos ergänzen: Geburtsvorbereitung, Energyclearing,
+    Rückführung, Radio Regenbogen
+
+[ ] Rückführung: Preis und Dauer ergänzen
+
+[ ] Energyclearing: Preis für Sitzungen vor Ort in der Praxis prüfen
+
+[ ] Texte zu Energyclearing und Rückführung von Claudia
+    gegenlesen lassen (neu formuliert nach der alten Seite)
+
+[ ] Über mich: Mit Claudia klären, ob die Erwähnung ihrer früheren
+    Behandlung wegen Depressionen öffentlich bleiben soll
+
+[ ] Klären, ob diese alten Seiten übernommen werden sollen:
+    Emotionscode, Gratis Hypnosen, Essential Clearing,
+    High-5-Coaching, LOVEwellness, GleichgewichtHEBEN.
+    Alte Blog-Artikel ggf. in den neuen Ratgeber übernehmen.
+
+[ ] Gesundheitsaussagen von jemandem prüfen lassen, der sich mit
+    dem Heilmittelwerbegesetz auskennt
+
+[ ] Nach dem Umzug: Google Search Console einrichten und die Sitemap
+    https://claudiamastoras.de/sitemap.xml einreichen
+
+[ ] Im Google-Unternehmensprofil die neue Website eintragen
+
+[ ] Strukturierte Daten testen:
+    https://search.google.com/test/rich-results
+    (eine Seite nach der anderen eingeben)
+
+
+--------------------------------------------
+6. FÜR ELIAS: NEUEN BAUSTEIN ANLEGEN
+--------------------------------------------
+
+  1. Neue Datei anlegen:
+       src/_includes/sektionen/<name>.njk
+     Am besten eine bestehende Datei kopieren.
+     Die Daten des Abschnitts heißen dort "s".
+  2. Das Aussehen in src/css/style.css ergänzen.
+  3. In .pages.yml unter "sektionen" -> "blocks" einen Eintrag
+     mit demselben Namen und den gewünschten Feldern ergänzen.

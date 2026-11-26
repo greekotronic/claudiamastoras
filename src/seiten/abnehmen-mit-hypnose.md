@@ -3,6 +3,7 @@ titel: Abnehmen mit Hypnose
 adresse: abnehmen-mit-hypnose
 seo_titel: Abnehmen mit Hypnose Köln | Claudia Mastoras – Hypnosecoach
 seo_beschreibung: Abnehmen mit Hypnose in Köln – nachhaltig und ohne Jojo-Effekt. Claudia Mastoras arbeitet mit deinem Unterbewusstsein, um Essgewohnheiten dauerhaft zu verändern.
+leistung: Abnehmen mit Hypnose
 sektionen:
   - typ: hero_seite
     etikett: Hypnose Köln

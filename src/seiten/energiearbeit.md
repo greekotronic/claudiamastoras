@@ -3,6 +3,7 @@ titel: Energyclearing
 adresse: energiearbeit
 seo_titel: Energyclearing & Energiearbeit Köln | Claudia Mastoras
 seo_beschreibung: Energyclearing mit Claudia Mastoras – in der Praxis in Köln oder als Fernbehandlung per Zoom oder WhatsApp. Für mehr Leichtigkeit und Klarheit.
+leistung: Energyclearing
 sektionen:
   - typ: hero_seite
     etikett: Energiearbeit Köln & online
