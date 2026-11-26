@@ -109,20 +109,7 @@ SCHRITT E – Zugang für Claudia
      und wählt das Repository aus.
 
 
-SCHRITT F – Kontaktformular aktivieren (kostenlos)
-
-  1. Auf web3forms.com Claudias E-Mail-Adresse eintragen
-     ("Create your Access Key"). Ein Konto ist nicht nötig.
-  2. Den Access Key aus der E-Mail kopieren.
-  3. Im Editor: Einstellungen -> Kontaktformular-Schlüssel
-     -> einfügen -> Save.
-  4. Ab dann erscheint auf der Kontaktseite das Formular.
-     Anfragen kommen per E-Mail bei Claudia an.
-     Kostenlos sind 250 Anfragen pro Monat.
-  5. Web3Forms in die Datenschutzerklärung aufnehmen.
-
-
-SCHRITT G – Besucherstatistik (optional, ohne Cookies)
+SCHRITT F – Besucherstatistik (optional, ohne Cookies)
 
   In Cloudflare: Workers & Pages -> claudiamastoras
   -> Metrics -> "Web Analytics" aktivieren.
@@ -214,36 +201,23 @@ NEUEN RATGEBER-ARTIKEL SCHREIBEN
 [ ] TidyCal-Buchungslink eintragen
     (der jetzige Link ist nur ein Platzhalter)
 
-[ ] Echte Google-Bewertungen statt der Platzhalter einsetzen
-    (Startseite: Bewertungs-Streifen, Stress-Seite: Kundenstimmen).
-    Keine ausgedachten Bewertungen verwenden!
-
 [ ] Zahlen prüfen: "5.0 Google Bewertung" stimmt?
-
-[ ] Kontaktformular aktivieren (Web3Forms, siehe Schritt F)
-
-[ ] Erreichbarkeit eintragen (Einstellungen -> Erreichbarkeit)
-
-[ ] Ablauf & Kosten: Zahlungsweise und Absage-Regel ergänzen
-    (dort stehen Platzhalter mit [BITTE ERGÄNZEN])
 
 [ ] Beispielartikel im Ratgeber von Claudia lesen und anpassen
 
-[ ] Startseite: Welche vier Tätigkeitsbereiche sollen gezeigt werden?
-
 [ ] Bildnachweis für das Portrait klären (Fotograf)
 
-[ ] Impressum vervollständigen
-    (E-Mail, Steuer-Angaben, Berufsbezeichnung)
+[ ] Datenschutzerklärung: Abschnitt 9 (Besucherstatistik) löschen, falls Cloudflare Web
+    Analytics nicht aktiviert wird.
+    Vor dem Livegang rechtlich prüfen lassen.
 
-[ ] Datenschutzerklärung einsetzen
-    (muss erwähnen: Cloudflare, TidyCal, Web3Forms, YouTube-Links.
-    Google Fonts werden NICHT mehr von Google geladen.)
+[ ] Auftragsverarbeitung (DPA) abschließen bzw. annehmen:
+    Cloudflare (im Dashboard), TidyCal (tidycal.com/dpa)
+
+[ ] Rückführung: Preis und Dauer ergänzen
 
 [ ] Fotos ergänzen: Geburtsvorbereitung, Energyclearing,
     Rückführung, Radio Regenbogen
-
-[ ] Rückführung: Preis und Dauer ergänzen
 
 [ ] Energyclearing: Preis für Sitzungen vor Ort in der Praxis prüfen
 

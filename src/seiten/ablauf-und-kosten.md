@@ -22,7 +22,7 @@ sektionen:
     titel: Von der Buchung zur *Veränderung*
     schritte:
       - titel: Termin buchen
-        text: Direkt online über den Buchungskalender – für die Praxis in Köln oder per Zoom. Oder ruf einfach an.
+        text: Direkt online über den Buchungskalender – für die Praxis in Köln oder per Jitsi. Oder ruf an bzw. schreib per WhatsApp (8–16 Uhr).
         hinweis: 5 Minuten
       - titel: Kostenloses Erstgespräch
         text: Wir klären dein Anliegen, beantworten deine Fragen und schauen, ob Hypnosecoaching für dich passt.
@@ -45,7 +45,7 @@ sektionen:
       <h3>3. Abschluss und Audio</h3>
       <p>Nach der Hypnose besprechen wir, was du erlebt hast, und ich gebe dir Impulse für deinen Alltag mit. Du erhältst eine persönliche Audio-Aufnahme, mit der du die Wirkung zuhause vertiefen kannst.</p>
       <h3>Online oder in der Praxis</h3>
-      <p>Alle Sitzungen sind in der Praxis in Köln Lindenthal oder online per Zoom möglich. Für die Online-Sitzung brauchst du einen ruhigen Raum, eine stabile Internetverbindung und am besten Kopfhörer.</p>
+      <p>Alle Sitzungen sind in der Praxis in Köln Lindenthal oder online per Jitsi möglich. Die Online-Sitzungen finden über Jitsi Meet statt. Du brauchst dafür kein Konto und musst nichts installieren – du bekommst einen Link und öffnest ihn einfach im Browser (am Handy über die kostenlose Jitsi-App). Außerdem brauchst du einen ruhigen Raum, eine stabile Internetverbindung und am besten Kopfhörer.</p>
   - typ: preise
     anker: preise
     etikett: Kosten
@@ -54,7 +54,7 @@ sektionen:
     karten:
       - bezeichnung: Erstgespräch
         preis: kostenlos
-        einheit: telefonisch oder per Zoom
+        einheit: telefonisch oder per Jitsi
         punkte:
           - Kennenlernen
           - Klären deines Anliegens
@@ -80,20 +80,20 @@ sektionen:
         einheit: 1 Stunde · Fernbehandlung
         punkte:
           - Clearing zu deinem Thema
-          - Online per Zoom oder WhatsApp
+          - Online per Jitsi oder WhatsApp
         button:
           text: Mehr erfahren
           link: /energiearbeit/
         empfohlen: false
-    hinweis: Studierende, Schülerinnen und Schüler sowie Kinder erhalten 15 % Ermäßigung. Für Abnehmen mit Hypnose gibt es ein 3er-Paket für 860 € (statt 960 €). Termine in Grenzach-Wyhlen auf Anfrage – abweichende Preise.
+    hinweis: Der Preis von 320 € gilt auch für die Raucherentwöhnung. Bezahlung vorab per PayPal oder vor Ort in bar. Kostenfreie Absage bis 48 Stunden vorher. Studierende, Schülerinnen und Schüler sowie Kinder erhalten 15 % Ermäßigung. Für Abnehmen mit Hypnose gibt es ein 3er-Paket für 860 € (statt 960 €). Termine in Grenzach-Wyhlen auf Anfrage – abweichende Preise.
   - typ: faq
     etikett: Häufige Fragen
     titel: Organisatorisches
     fragen:
       - frage: Wie bezahle ich?
-        antwort: "[BITTE ERGÄNZEN – z. B. Bezahlung bei der Online-Buchung, per Überweisung oder in bar in der Praxis]"
+        antwort: Du kannst vorab per PayPal oder vor Ort in der Praxis in bar bezahlen.
       - frage: Kann ich einen Termin absagen oder verschieben?
-        antwort: "[BITTE ERGÄNZEN – z. B. kostenfrei bis 48 Stunden vorher]"
+        antwort: Ja. Bis 48 Stunden vor dem Termin kannst du kostenfrei absagen oder verschieben. Bei einer späteren Absage oder wenn du nicht erscheinst, fallen Ausfallgebühren an.
       - frage: Übernimmt die Krankenkasse die Kosten?
         antwort: Gesetzliche Krankenkassen übernehmen die Kosten für Hypnosecoaching in der Regel nicht. Manche private Zusatzversicherungen erstatten einen Teil – frag am besten direkt bei deiner Versicherung nach. Für die Geburtsvorbereitung lohnt sich die Nachfrage besonders.
       - frage: Wie viele Sitzungen brauche ich?

@@ -50,3 +50,17 @@ const nav = document.getElementById("nav");
 const onScroll = () => nav && nav.classList.toggle("scrolled", window.scrollY > 50);
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
+
+// Videos erst nach Klick von YouTube laden (datenschutzfreundlich)
+document.querySelectorAll(".video-start").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.video;
+    const start = parseInt(btn.dataset.start || "0", 10);
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&start=${start}`;
+    f.title = btn.getAttribute("aria-label") || "Video";
+    f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+    f.allowFullscreen = true;
+    btn.replaceWith(f);
+  });
+});

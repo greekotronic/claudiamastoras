@@ -1,0 +1,23 @@
+{%- from "makros.njk" import etikett -%}
+<section class="sec bg-warm"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  {%- if s.titel %}<h2 class="h2 schmal reveal">{{ s.titel | em | safe }}</h2>{% endif %}
+  {%- if s.text %}<p class="lead reveal">{{ s.text }}</p>{% endif %}
+  {%- if s.eintraege and s.eintraege.length %}
+  <div class="press-grid">
+    {%- for e in s.eintraege %}
+    <a class="press-card reveal" href="{{ e.link }}" target="_blank" rel="noopener">
+      <div class="press-quelle">{{ e.quelle }}{% if e.datum %} · {{ e.datum }}{% endif %}</div>
+      <h3>{{ e.titel }}</h3>
+      <span class="entry-link">{{ e.linktext or "Ansehen" }} <span class="entry-arrow">→</span></span>
+    </a>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+  {%- if s.profile_zeigen and site.profile and site.profile.length %}
+  <h3 class="profile-titel reveal">{{ s.profile_titel or "Claudia im Netz" }}</h3>
+  <div class="profile-row reveal">
+    {%- for p in site.profile %}<a class="btn-secondary" href="{{ p.url }}" target="_blank" rel="noopener me">{{ p.name }}</a>{% endfor %}
+  </div>
+  {%- endif %}
+</section>

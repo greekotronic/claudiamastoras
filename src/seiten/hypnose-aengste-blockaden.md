@@ -66,6 +66,14 @@ sektionen:
     inhalt: |-
       <p>Mein Angebot richtet sich an Menschen, die psychisch stabil sind und an Alltagsthemen wie Nervosität, Selbstzweifeln oder hinderlichen Gewohnheiten arbeiten möchten. Ich stelle keine Diagnosen und behandle keine Krankheiten.</p>
       <p>Wenn du dich in therapeutischer Behandlung befindest und dir eine Hypnose als Ergänzung wünschst, sprich bitte vorher mit deiner Therapeutin oder deinem Therapeuten. Im Erstgespräch kläre ich mit dir offen, ob mein Angebot für dich passt.</p>
+  - typ: stimmen
+    etikett: Stimmen
+    titel: Wie Klienten es *erleben*
+    stimmen:
+      - text: Die Gespräche haben mir geholfen, meine Situation besser zu verstehen und neue Wege im Umgang mit meinen Herausforderungen zu finden. Ich habe mich stets ernst genommen gefühlt und konnte mich in meinem eigenen Tempo entwickeln
+        name: Bernd K. · Google-Bewertung
+      - text: Man fühlt sich direkt gesehen, verstanden und kann dadurch zu ihr Vertrauen aufbauen und sich auf die Hypnose rundum einlassen.
+        name: Stefanie · Google-Bewertung
   - typ: faq
     etikett: Häufige Fragen
     titel: Was du wissen *möchtest*
@@ -77,7 +85,7 @@ sektionen:
       - frage: Muss ich in der Hypnose über alles sprechen?
         antwort: Nein. Du entscheidest, was du erzählen möchtest. Vieles kann in der Hypnose auch bearbeitet werden, ohne dass du jedes Detail aussprechen musst.
       - frage: Geht das auch online?
-        antwort: Ja. Alle Sitzungen sind auch online per Zoom möglich – viele empfinden es als angenehm, dabei in ihrer gewohnten Umgebung zu sein.
+        antwort: Ja. Alle Sitzungen sind auch online per Jitsi möglich – viele empfinden es als angenehm, dabei in ihrer gewohnten Umgebung zu sein.
   - typ: cta
     etikett: Bereit?
     titel: Der erste Schritt ist *ein Gespräch.*

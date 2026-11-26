@@ -1,7 +1,7 @@
-{%- from "makros.njk" import button -%}
-<section class="hero-start"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+{%- from "makros.njk" import button, video -%}
+<section class="hero-start{% if s.video_id %} mit-video{% endif %}"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
   <div class="hero-bg"></div>
-  <div class="hero-decoration"></div>
+  {%- if not s.video_id %}<div class="hero-decoration"></div>{% endif %}
   <div class="hero-content">
     {%- if s.etikett %}
     <div class="badge"><span class="badge-dot"></span>{{ s.etikett }}</div>
@@ -13,5 +13,10 @@
       {{ button(s.button2, "btn-secondary", site) }}
     </div>
   </div>
+  {%- if s.video_id %}
+  <div class="hero-video">
+    {{ video(s.video_id, s.video_start, s.video_bild, s.video_titel) }}
+  </div>
+  {%- endif %}
   <div class="hero-scroll"><div class="scroll-line"></div>Entdecken</div>
 </section>

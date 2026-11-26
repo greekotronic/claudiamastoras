@@ -18,3 +18,15 @@
   {%- else %}<span class="platzhalter-text">{{ platzhalter or "Foto folgt" }}</span>{% endif %}
 </div>
 {%- endmacro %}
+
+{#- YouTube-Video mit Vorschaubild: lädt YouTube erst nach Klick (DSGVO) -#}
+{% macro video(id, start, poster, titel, ganz) -%}
+<div class="video-box{% if ganz %} poster-ganz{% endif %}">
+  <button type="button" class="video-start" data-video="{{ id }}" data-start="{{ start or 0 }}" aria-label="Video abspielen: {{ titel }}">
+    {%- if poster %}<img src="{{ poster }}" alt="" {{ poster | bildmass | safe }} loading="lazy" decoding="async">{% endif %}
+    <span class="video-play" aria-hidden="true"></span>
+    {%- if titel %}<span class="video-label">{{ titel }}</span>{% endif %}
+  </button>
+</div>
+<p class="video-hinweis">Mit dem Klick auf „Abspielen“ wird das Video von YouTube geladen. Dabei werden Daten an Google übertragen – mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
+{%- endmacro %}

@@ -8,7 +8,7 @@ sektionen:
   - typ: hero_seite
     etikett: Hypnosecoach in Köln
     titel: Hypnose in *Köln* – tief, persönlich und auf Augenhöhe
-    text: In meiner Praxis in Köln Lindenthal und online per Zoom begleite ich dich mit Hypnose und Coaching dabei, alte Muster zu lösen und neue Wege zu gehen – bei Stress, beim Abnehmen, bei inneren Blockaden und mehr.
+    text: In meiner Praxis in Köln Lindenthal und online per Jitsi begleite ich dich mit Hypnose und Coaching dabei, alte Muster zu lösen und neue Wege zu gehen – bei Stress, beim Abnehmen, bei inneren Blockaden und mehr.
     bild: /bilder/claudia-lachend.webp
     bild_alt: Claudia Mastoras in ihrer Praxis für Hypnose in Köln
     button1:
@@ -33,14 +33,22 @@ sektionen:
         titel: Stress & Erschöpfung
         text: Gedankenkarussell, innere Unruhe, schlechter Schlaf – wenn du funktionierst, aber nicht mehr zur Ruhe kommst.
         link: /stress-management/
-      - icon: ✨
-        titel: Abnehmen
-        text: Emotionales Essen und der Jojo-Effekt haben oft Ursachen im Unterbewusstsein. Dort setzen wir an.
-        link: /abnehmen-mit-hypnose/
       - icon: 🌱
         titel: Ängste & Blockaden
         text: Nervosität, Selbstzweifel oder Muster, die dich immer wieder ausbremsen.
         link: /hypnose-aengste-blockaden/
+      - icon: ✨
+        titel: Abnehmen
+        text: Emotionales Essen und der Jojo-Effekt haben oft Ursachen im Unterbewusstsein. Dort setzen wir an.
+        link: /abnehmen-mit-hypnose/
+      - icon: 🍃
+        titel: Rauchfrei werden
+        text: Die Gewohnheit lösen, statt gegen sie anzukämpfen.
+        link: /hypnose-raucherentwoehnung/
+  - typ: einstieg
+    etikett: Weitere Angebote
+    titel: ""
+    karten:
       - icon: 🌸
         titel: Geburtsvorbereitung
         text: Hypnobirthing – mentale Vorbereitung auf eine selbstbestimmte, entspannte Geburt.
@@ -91,12 +99,22 @@ sektionen:
     button:
       text: Mehr über Claudia
       link: /ueber-mich/
+  - typ: stimmen
+    etikett: Stimmen
+    titel: Was Klienten *sagen*
+    stimmen:
+      - text: Die Hypnose bei Claudia hat bei mir richtig viel in Bewegung gebracht! … Die Hypnose war intensiv, aber vor allem unglaublich erkenntnisreich. Seitdem merke ich jeden Tag kleine Veränderungen in meinen Gedanken.
+        name: Octavia O. · Google-Bewertung
+      - text: Ich hatte drei unglaublich tolle Hypnose-Sitzungen bei Claudia, die mich sehr weitergebracht haben. … Mir hat vor allem auch Claudias Stimme sehr gut gefallen, sowohl während der Hypnose als auch in den tollen Audios, die ich danach rauf und runter gehört habe.
+        name: Hannah · Google-Bewertung
+      - text: Ich habe mich bereits 2 Hypnosen unterzogen. Und ich bin sehr beeindruckt. Dachte immer ich sei nicht zu hypnotisieren. Ich habe mich geirrt. … Claudia nimmt sich Zeit, hört aufmerksam zu und schafft eine vertrauensvolle Atmosphäre, in der man offen über alles sprechen kann.
+        name: Bernd K. · Google-Bewertung
   - typ: faq
     etikett: Häufige Fragen
     titel: Hypnose in Köln – *Fragen & Antworten*
     fragen:
       - frage: Wo findet die Hypnose in Köln statt?
-        antwort: Meine Praxis befindet sich in der Weißhausstraße 23 in 50939 Köln-Lindenthal (3. Etage, mit Aufzug), in der KTK – Kölner Therapeuten Kooperation, an der Grenze zu Klettenberg und Sülz. Alle Sitzungen sind auch online per Zoom möglich.
+        antwort: Meine Praxis befindet sich in der Weißhausstraße 23 in 50939 Köln-Lindenthal (3. Etage, mit Aufzug), in der KTK – Kölner Therapeuten Kooperation, an der Grenze zu Klettenberg und Sülz. Alle Sitzungen sind auch online per Jitsi möglich.
       - frage: Kann jeder hypnotisiert werden?
         antwort: Fast jeder Mensch kann in Hypnose gehen, denn es ist ein natürlicher Zustand. Wichtig ist, dass du dich darauf einlassen möchtest. Viele, die glauben, nicht hypnotisierbar zu sein, sind nach der Sitzung überrascht.
       - frage: Verliere ich in der Hypnose die Kontrolle?
@@ -106,7 +124,7 @@ sektionen:
       - frage: Wie viele Sitzungen brauche ich?
         antwort: Das hängt von deinem Thema ab. Manche Anliegen lassen sich in ein bis zwei Sitzungen bearbeiten, bei anderen sind zwei bis sechs Sitzungen sinnvoll. Wir besprechen das im Erstgespräch.
       - frage: Ist Hypnose online genauso möglich?
-        antwort: Ja. Viele Klienten schätzen die Online-Sitzung per Zoom, weil sie in ihrer vertrauten Umgebung bleiben. Du brauchst nur einen ruhigen Raum, eine stabile Internetverbindung und Kopfhörer.
+        antwort: Ja. Viele Klienten schätzen die Online-Sitzung per Jitsi, weil sie in ihrer vertrauten Umgebung bleiben. Jitsi läuft ohne Anmeldung direkt im Browser. Du brauchst nur einen ruhigen Raum, eine stabile Internetverbindung und Kopfhörer.
   - typ: cta
     etikett: Bereit?
     titel: |-

@@ -76,7 +76,7 @@ sektionen:
       - Individuelle Hypnose als Herzstück der Sitzung – Tiefenarbeit mit deinem Unterbewusstsein
       - "Next Level Coaching: Impulse und Werkzeuge für deinen Alltag"
       - Persönliche Audio-Aufnahme zur täglichen Vertiefung und Selbsthypnose
-      - Online per Zoom oder in der Praxis in Köln – du entscheidest
+      - Online per Jitsi oder in der Praxis in Köln – du entscheidest
   - typ: angebote
     anker: angebote
     hintergrund: hell
@@ -115,7 +115,7 @@ sektionen:
     titel: Von der Buchung zur *inneren Ruhe*
     schritte:
       - titel: Termin buchen
-        text: Direkt online für Köln oder Zoom. Kein Wartezimmer, kein bürokratischer Aufwand.
+        text: Direkt online buchen – für die Praxis in Köln oder per Jitsi. Kein Wartezimmer, kein bürokratischer Aufwand.
         hinweis: 5 Minuten
       - titel: Kostenloses Erstgespräch
         text: Claudia hört zu, versteht dein Thema und erklärt, wie die Arbeit konkret aussieht.
@@ -130,12 +130,12 @@ sektionen:
     etikett: Stimmen
     titel: Was Klienten *sagen*
     stimmen:
-      - text: Hier eine echte Google-Bewertung zum Thema Stress oder Schlaf einfügen.
-        name: Vorname N. · Ort
-      - text: Hier eine zweite echte Google-Bewertung einfügen.
-        name: Vorname N. · Ort
-      - text: Hier eine dritte echte Google-Bewertung einfügen.
-        name: Vorname N. · Ort
+      - text: Schon im ausführlichen Vorgespräch haben wir meine negativen Glaubenssätze angeschaut und in positive umgewandelt. … Claudia hat mir zusätzlich eine persönliche Sprachnachricht und eine individuell auf mich abgestimmte Affirmation erstellt, die ich täglich höre. Beides hilft mir sehr dabei, alte Gedankenspiralen zu durchbrechen und neuen, positiven Gedanken immer mehr Raum zu geben.
+        name: Octavia O. · Google-Bewertung
+      - text: Claudia kann sehr gut zuhören, stellt genau die richtigen Fragen und ich habe mich von der ersten Sekunde an total wohl gefühlt und öffnen können. … Mir hat vor allem auch Claudias Stimme sehr gut gefallen, sowohl während der Hypnose als auch in den tollen Audios, die ich danach rauf und runter gehört habe.
+        name: Hannah · Google-Bewertung
+      - text: Heute zeigt sich das eigentliche Geschenk dieser Reise. Der Blick auf die Dinge hat sich grundlegend verändert. Themen, die vorher schwere Unruhe und Sorgen auslösten, tragen nun eine spürbare Leichtigkeit in sich.
+        name: Mary H. · Google-Bewertung
   - typ: faq
     etikett: Häufige Fragen
     titel: Was du wissen möchtest
@@ -149,7 +149,7 @@ sektionen:
       - frage: Was ist der Unterschied zwischen Einzelsitzung und Kurs?
         antwort: Die Einzelsitzung arbeitet intensiv mit deinem speziellen Thema auf einer tiefen, persönlichen Ebene. Der Stressmanagement-Kurs vermittelt zusätzlich Werkzeuge für den Alltag, die du langfristig selbst anwenden kannst. Beides ergänzt sich gut.
       - frage: Geht das auch online von zuhause?
-        antwort: Ja – alle Sitzungen sind online per Zoom oder in der Praxis in Köln Lindenthal möglich. Du brauchst nur eine ruhige Ecke und eine stabile Internetverbindung.
+        antwort: Ja – alle Sitzungen sind online per Jitsi oder in der Praxis in Köln Lindenthal möglich. Du brauchst nur eine ruhige Ecke und eine stabile Internetverbindung.
   - typ: cta
     etikett: Bereit?
     titel: |-

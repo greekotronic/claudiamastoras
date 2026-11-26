@@ -55,7 +55,7 @@ sektionen:
       - Analyse deiner Ernährungsgewohnheiten, deines Selbstbildes und deiner Stressmuster
       - Zugang zum Selbstlern-Kurs GleichgewichtHEBEN zur Vertiefung zuhause
       - Persönliche Audio-Aufnahme zur täglichen Selbsthypnose nach der Sitzung
-      - Sitzungen online per Zoom oder in der Praxis in Köln Lindenthal
+      - Sitzungen online per Jitsi oder in der Praxis in Köln Lindenthal
       - "Empfehlung: 2 bis 4 Sitzungen im Abstand von 2 bis 4 Wochen"
   - typ: ablauf
     stil: karten
@@ -63,7 +63,7 @@ sektionen:
     titel: Von der Buchung zur *Veränderung*
     schritte:
       - titel: Termin buchen
-        text: Direkt online – für die Praxis in Köln oder per Zoom. Kein langes Hin und Her.
+        text: Direkt online – für die Praxis in Köln oder per Jitsi. Kein langes Hin und Her.
         hinweis: 5 Minuten
       - titel: Erstgespräch
         text: Claudia nimmt sich Zeit für dich, hört zu und klärt dein Thema und deine Ziele.
@@ -78,7 +78,7 @@ sektionen:
     anker: preise
     etikett: Investition
     titel: Transparente Preise
-    text: Alle Sitzungen sind in Köln oder online per Zoom buchbar.
+    text: Alle Sitzungen sind in Köln oder online per Jitsi buchbar.
     karten:
       - bezeichnung: Einzelsitzung
         preis: 320 €
@@ -111,9 +111,11 @@ sektionen:
     titel: 30 Minuten live – Tausende Menschen in Hypnose
     text: Beim Hypnose-Experiment „Abnehmen mit Hypnose“ von Radio Regenbogen führte Claudia Mastoras Tausende Zuhörer gleichzeitig in Hypnose – live im Radio.
     button:
-      text: Das Experiment ansehen
+      text: Zum Bericht bei Radio Regenbogen
       link: https://www.regenbogen.de/abnehmen-mit-hypnose-das-experiment
-    bild: ""
+    bild: /bilder/radio-regenbogen.webp
+    video_id: iEPXPd-pfYg
+    video_start: 60
     bild_alt: Claudia Mastoras bei Radio Regenbogen
   - typ: faq
     etikett: Häufige Fragen
@@ -125,8 +127,8 @@ sektionen:
         antwort: Hypnose setzt dort an, wo Diäten oft nicht hinkommen – im Unterbewusstsein. Emotionale Essgewohnheiten, Stressmuster und unbewusste Überzeugungen werden direkt bearbeitet. Ein bestimmtes Ergebnis kann niemand versprechen – aber viele Klienten erleben, dass sich ihr Verhältnis zum Essen spürbar verändert.
       - frage: Kann ich überhaupt hypnotisiert werden?
         antwort: Sehr viele Menschen glauben, sie könnten es nicht – und merken in der Sitzung, dass es doch geht. Hypnose ist kein Zaubertrick, sondern ein natürlicher, tiefer Entspannungszustand. Du bleibst jederzeit bewusst, erinnerst dich an alles und kannst die Sitzung jederzeit beenden.
-      - frage: Geht das auch online per Zoom?
-        antwort: Ja – alle Sitzungen sind sowohl in der Praxis in Köln Lindenthal als auch online per Zoom möglich. Du brauchst eine ruhige Umgebung, eine Kamera und eine stabile Internetverbindung.
+      - frage: Geht das auch online per Jitsi?
+        antwort: Ja – alle Sitzungen sind sowohl in der Praxis in Köln Lindenthal als auch online per Jitsi möglich. Du brauchst eine ruhige Umgebung, eine Kamera und eine stabile Internetverbindung.
       - frage: Muss ich während der Hypnosesitzungen eine Diät einhalten?
         antwort: Nein. Hypnose zum Abnehmen arbeitet nicht mit Verboten oder Diätplänen. Das Ziel ist, dass sich dein Verhältnis zum Essen von innen heraus verändert – ohne Zwang und ohne Verbotslisten.
   - typ: cta

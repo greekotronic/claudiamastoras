@@ -1,4 +1,4 @@
-{%- from "makros.njk" import button, bild -%}
+{%- from "makros.njk" import button, bild, video -%}
 <section class="media-strip bg-dark"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
   <div class="media-content reveal">
     {%- if s.etikett %}<div class="pill">{{ s.etikett }}</div>{% endif %}
@@ -7,6 +7,7 @@
     {{ button(s.button, "btn-light", site) }}
   </div>
   <div class="reveal reveal-delay-1">
-    {{ bild(s.bild, s.bild_alt, "media-img", "Foto Radio Regenbogen") }}
+    {%- if s.video_id %}{{ video(s.video_id, s.video_start, s.bild, s.video_titel, true) }}
+    {%- else %}{{ bild(s.bild, s.bild_alt, "media-img", "Foto Radio Regenbogen") }}{% endif %}
   </div>
 </section>

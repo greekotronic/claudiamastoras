@@ -2,7 +2,7 @@
 <section class="sec bg-cream"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
   {{ etikett(s.etikett) }}
   {%- if s.titel %}<h2 class="h2 schmal reveal">{{ s.titel | em | safe }}</h2>{% endif %}
-  <div class="entry-grid">
+  <div class="entry-grid anzahl-{{ s.karten.length }}">
     {%- for k in s.karten %}
     <a href="{{ k.link or '#' }}" class="entry-card reveal reveal-delay-{{ loop.index0 % 3 }}">
       <div class="entry-number">{{ loop.index | zweistellig }}</div>

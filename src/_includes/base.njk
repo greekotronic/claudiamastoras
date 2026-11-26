@@ -72,6 +72,11 @@
   <div>
     <div class="footer-logo">{{ site.name }}</div>
     <p class="footer-tagline">{{ site.untertitel }}<br>{{ site.fusszeile_text }}</p>
+    {%- if site.profile and site.profile.length %}
+    <ul class="footer-social" aria-label="Claudia im Netz">
+      {%- for p in site.profile %}<li><a href="{{ p.url }}" target="_blank" rel="noopener me">{{ p.name }}</a></li>{% endfor %}
+    </ul>
+    {%- endif %}
   </div>
   <div class="footer-col">
     <h4>Angebote</h4>
@@ -94,9 +99,9 @@
     <ul>
       <li><a href="/kontakt/">{{ site.strasse }}, {{ site.plz }} {{ site.ort }}</a></li>
       <li><a href="tel:{{ site.telefon | tel }}">{{ site.telefon }}</a></li>
+      {%- if site.whatsapp %}<li><a href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener">WhatsApp</a></li>{% endif %}
       {%- if site.email %}<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{% endif %}
       <li><a href="{{ '' | ziel(site) }}">{{ site.buchung_text }}</a></li>
-      {%- for p in site.profile %}<li><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a></li>{% endfor %}
       <li><a href="/impressum/">Impressum</a></li>
       <li><a href="/datenschutz/">Datenschutz</a></li>
     </ul>

@@ -111,6 +111,34 @@ sektionen:
         titel: Ausbildung zur staatlich anerkannten Heilerziehungspflegerin
       - zeit: "1984"
         titel: Geboren in Lörrach
+  - typ: presse
+    anker: presse
+    etikett: Presse & Medien
+    titel: Claudia in den *Medien*
+    text: Im Oktober 2021 begleitete Claudia das Hypnose-Experiment von Radio Regenbogen – live im Radio.
+    eintraege:
+      - quelle: Radio Regenbogen
+        datum: 15.10.2021
+        titel: Abnehmen nur durch Hypnose
+        link: https://www.regenbogen.de/nachrichten/magazin/20211015/abnehmen-nur-durch-hypnose
+        linktext: Artikel lesen
+      - quelle: Radio Regenbogen
+        datum: 19.10.2021
+        titel: Müssen Hypnosen wiederholt werden?
+        link: https://www.regenbogen.de/nachrichten/magazin/20211019/muessen-hypnosen-wiederholt-werden
+        linktext: Artikel lesen
+      - quelle: Speyer-Kurier
+        datum: 20.10.2021
+        titel: Abnehmen übers Radio
+        link: https://www.speyer-kurier.de/kuriere/medien-kurier/artikel/abnehmen-uebers-radio
+        linktext: Artikel lesen
+      - quelle: YouTube · Radio Regenbogen
+        datum: "2021"
+        titel: Das Hypnose-Experiment
+        link: https://www.youtube.com/watch?v=iEPXPd-pfYg&t=60s
+        linktext: Video ansehen
+    profile_zeigen: true
+    profile_titel: Claudia im Netz – Hypnosen, Videos & mehr
   - typ: werte
     titel: |-
       Was Claudia
@@ -157,7 +185,7 @@ sektionen:
     titel: Die *Praxis* in Köln – und überall online
     text: |-
       <p>Claudias Praxis befindet sich in der KTK – Kölner Therapeuten Kooperation in Köln Lindenthal, direkt an der Grenze zu Klettenberg und Sülz. Ein ruhiger, professioneller Rahmen für intensive Arbeit.</p>
-      <p>Alle Angebote sind auch online per Zoom buchbar – mit dem Vorteil, in der eigenen vertrauten Umgebung zu sein.</p>
+      <p>Alle Angebote sind auch online per Jitsi buchbar – mit dem Vorteil, in der eigenen vertrauten Umgebung zu sein.</p>
       <p>Mehrmals im Jahr ist Claudia auch in Grenzach-Wyhlen. Termine dort bitte telefonisch anfragen.</p>
     orte:
       - icon: 📍
@@ -166,7 +194,7 @@ sektionen:
           Weißhausstr. 23, 50939 Köln · 3. Etage (mit Aufzug)
           KTK – Kölner Therapeuten Kooperation
       - icon: 💻
-        titel: Online via Zoom
+        titel: Online per Jitsi
         text: |-
           Alle Sitzungen auch online buchbar
           Bequem aus deiner vertrauten Umgebung

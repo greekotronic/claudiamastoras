@@ -18,30 +18,39 @@ sektionen:
     button2:
       text: Mehr erfahren
       link: "#einstieg"
+    video_id: GbYEsuY3MQk
+    video_bild: /bilder/claudia-lachend.webp
+    video_titel: Claudia stellt sich vor
   - typ: vertrauen
     sterne_text: 5.0 · Google Bewertungen
     zitate:
-      - text: Hier eine echte Google-Bewertung einfügen.
-        name: Vorname N., Ort
-      - text: Hier eine zweite echte Google-Bewertung einfügen.
-        name: Vorname N., Ort
+      - text: Die Hypnose bei Claudia hat bei mir richtig viel in Bewegung gebracht! … Seitdem merke ich jeden Tag kleine Veränderungen in meinen Gedanken.
+        name: Octavia O. · Google-Bewertung
+      - text: Claudia kann sehr gut zuhören, stellt genau die richtigen Fragen und ich habe mich von der ersten Sekunde an total wohl gefühlt und öffnen können.
+        name: Hannah · Google-Bewertung
+      - text: Dachte immer ich sei nicht zu hypnotisieren. Ich habe mich geirrt.
+        name: Bernd K. · Google-Bewertung
   - typ: einstieg
     anker: einstieg
     etikett: Dein Einstieg
     titel: Wo trägt dich das Leben gerade am schwersten?
     karten:
       - icon: 🌿
-        titel: Ich leide unter Stress und Erschöpfung
-        text: Ständiger Druck, Gedankenkreise, Schlafprobleme – du funktionierst, aber du lebst nicht wirklich.
+        titel: Stress & Erschöpfung
+        text: Ständiger Druck, Gedankenkarussell, Schlafprobleme – du funktionierst, aber du lebst nicht wirklich.
         link: /stress-management/
+      - icon: 🌱
+        titel: Ängste & Blockaden
+        text: Nervosität, Selbstzweifel oder alte Muster, die dich immer wieder ausbremsen.
+        link: /hypnose-aengste-blockaden/
       - icon: ✨
-        titel: Ich möchte abnehmen – nachhaltig
+        titel: Abnehmen
         text: Keine Diäten mehr, kein Jojo-Effekt. Echte Veränderung beginnt im Unterbewusstsein.
         link: /abnehmen-mit-hypnose/
-      - icon: 🔮
-        titel: Ich spüre, dass mehr möglich ist
-        text: Alte Muster, emotionale Blockaden, Energiearbeit – für alle, die tiefer gehen möchten.
-        link: /energiearbeit/
+      - icon: 🍃
+        titel: Rauchfrei werden
+        text: Aufhören, ohne gegen dich selbst zu kämpfen – Hypnose setzt bei den Gewohnheiten an.
+        link: /hypnose-raucherentwoehnung/
   - typ: ueber_teaser
     bild: /bilder/claudia-portrait.webp
     bild_alt: Portrait von Claudia Mastoras, Hypnosecoach in Köln
@@ -63,13 +72,28 @@ sektionen:
     button:
       text: Mehr über Claudia
       link: /ueber-mich/
+  - typ: kacheln
+    hintergrund: hell
+    nummern: false
+    etikett: Meine Arbeitsweise
+    titel: Was meine Arbeit *besonders* macht
+    karten:
+      - icon: ⏳
+        titel: Zeit für dich
+        text: Eine Sitzung dauert 2 bis 2,5 Stunden. So bleibt Raum für ein ausführliches Gespräch und für eine Hypnose, die wirklich in die Tiefe geht.
+      - icon: 🎧
+        titel: Audio für zuhause
+        text: Nach jeder Sitzung bekommst du eine persönliche Audio-Aufnahme, mit der du die Veränderung im Alltag weiter vertiefen kannst.
+      - icon: 🎓
+        titel: Fundiert ausgebildet
+        text: Zertifizierter OMNI Hypnosecoach, staatlich anerkannte Heilerziehungspflegerin und 20 Jahre Erfahrung in der Arbeit mit Menschen.
   - typ: ablauf
     stil: kreise
     etikett: So funktioniert es
     titel: Drei Schritte zu deiner Veränderung
     schritte:
       - titel: Termin buchen
-        text: Wähle deinen Wunschtermin direkt online – für Köln oder per Zoom. Einfach, schnell, unkompliziert.
+        text: Wähle deinen Wunschtermin direkt online – für Köln oder per Jitsi. Einfach, schnell, unkompliziert.
       - titel: Kostenloses Erstgespräch
         text: Claudia nimmt sich Zeit für dich – um dein Thema zu verstehen und gemeinsam den besten Weg zu finden.
       - titel: Deine Veränderung beginnt
@@ -81,10 +105,32 @@ sektionen:
       Radio Regenbogen
     text: Tausende Menschen erlebten Claudias Arbeit live – beim Hypnose-Experiment von Radio Regenbogen.
     button:
-      text: Video ansehen
-      link: https://www.youtube.com/watch?v=iEPXPd-pfYg&t=60s
-    bild: ""
-    bild_alt: Claudia Mastoras bei Radio Regenbogen
+      text: Zum Bericht bei Radio Regenbogen
+      link: https://www.regenbogen.de/nachrichten/magazin/20211015/abnehmen-nur-durch-hypnose
+    bild: /bilder/radio-regenbogen.webp
+    bild_alt: Claudia Mastoras beim Hypnose-Experiment von Radio Regenbogen
+    video_id: iEPXPd-pfYg
+    video_start: 60
+  - typ: praxis
+    anker: praxis
+    etikett: Praxis in Köln
+    titel: Hypnose in *Köln Lindenthal* – und online
+    text: |-
+      <p>Meine Praxis liegt in der Weißhausstraße in Köln Lindenthal, an der Grenze zu Klettenberg und Sülz. Alle Sitzungen sind auch online per Jitsi möglich.</p>
+    orte:
+      - icon: 📍
+        titel: Köln Lindenthal
+        text: |-
+          Weißhausstr. 23, 50939 Köln · 3. Etage (mit Aufzug)
+          KTK – Kölner Therapeuten Kooperation
+      - icon: 💻
+        titel: Online per Jitsi
+        text: Alle Sitzungen auch online buchbar
+    button:
+      text: Kontakt & Anfahrt
+      link: /kontakt/
+    bild: /bilder/claudia-lachend.webp
+    bild_alt: Claudia Mastoras in ihrer Praxis in Köln Lindenthal
   - typ: cta
     etikett: Bereit?
     titel: |-

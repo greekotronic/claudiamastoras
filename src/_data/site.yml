@@ -2,7 +2,7 @@ name: Claudia Mastoras
 untertitel: Hypnose · Coaching · Energiearbeit
 fusszeile_text: Köln & online
 url: https://claudiamastoras.de
-beschreibung: Hypnosecoach und Energiepraktikerin in Köln. Hypnose, Coaching und Energiearbeit – in der Praxis in Köln Lindenthal und online per Zoom.
+beschreibung: Hypnosecoach und Energiepraktikerin in Köln. Hypnose, Coaching und Energiearbeit – in der Praxis in Köln Lindenthal und online per Jitsi.
 buchung_url: https://tidycal.com/claudiamastoras
 buchung_text: Termin buchen
 telefon: 0179 102 11 66
@@ -20,6 +20,8 @@ menue:
     link: /abnehmen-mit-hypnose/
   - text: Ängste
     link: /hypnose-aengste-blockaden/
+  - text: Rauchfrei
+    link: /hypnose-raucherentwoehnung/
   - text: Über Claudia
     link: /ueber-mich/
   - text: Kontakt
@@ -33,6 +35,8 @@ fusszeile_angebote:
     link: /abnehmen-mit-hypnose/
   - text: Ängste & Blockaden
     link: /hypnose-aengste-blockaden/
+  - text: Rauchfrei mit Hypnose
+    link: /hypnose-raucherentwoehnung/
   - text: Geburtsvorbereitung
     link: /geburtsvorbereitung/
   - text: Energyclearing
@@ -42,13 +46,22 @@ fusszeile_angebote:
 profile:
   - name: Instagram
     url: https://www.instagram.com/claudiamastoras_official/
+  - name: Facebook
+    url: https://www.facebook.com/claudia.mastoras.1
+  - name: YouTube
+    url: https://www.youtube.com/@claudiamastorashypnoseemot1314
+  - name: Spotify
+    url: https://open.spotify.com/artist/0W6ooOx8K9Ta4LzJCIyjYa
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/claudia-mastoras-42a303180
   - name: Google
-    url: https://share.google/NBrLth0xyPtWLSrRU
+    url: https://share.google/pAY7GE5hbNiOxr2M8
 qualifikationen:
   - Staatlich anerkannte Heilerziehungspflegerin
   - Zertifizierter OMNI Hypnosecoach
   - Zertifizierte Soul & Parts Therapeutin
   - Kursleiterin für mentale Geburtsvorbereitung (Hypnobirthing)
+  - Raucherentwöhnung mit Organsprachetherapie
   - EmotionsCode nach Bradley Nelson
 fusszeile_infos:
   - text: Ablauf & Kosten
@@ -59,5 +72,5 @@ fusszeile_infos:
     link: /ueber-mich/
   - text: Kontakt & Anfahrt
     link: /kontakt/
-erreichbarkeit: "[BITTE ERGÄNZEN – z. B. Mo–Fr 9–18 Uhr, telefonisch oder per E-Mail]"
-formular_key: ""
+erreichbarkeit: 8 bis 16 Uhr – telefonisch oder per WhatsApp
+whatsapp: "491791021166"

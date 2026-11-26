@@ -2,7 +2,7 @@
 titel: Energyclearing
 adresse: energiearbeit
 seo_titel: Energyclearing & Energiearbeit Köln | Claudia Mastoras
-seo_beschreibung: Energyclearing mit Claudia Mastoras – in der Praxis in Köln oder als Fernbehandlung per Zoom oder WhatsApp. Für mehr Leichtigkeit und Klarheit.
+seo_beschreibung: Energyclearing mit Claudia Mastoras – in der Praxis in Köln oder als Fernbehandlung per Jitsi oder WhatsApp. Für mehr Leichtigkeit und Klarheit.
 leistung: Energyclearing
 sektionen:
   - typ: hero_seite
@@ -43,7 +43,7 @@ sektionen:
         text: Eine sanfte energetische Arbeit entlang der Wirbelsäule – für mehr Aufrichtung und Leichtigkeit.
       - icon: 💻
         titel: Vor Ort oder aus der Ferne
-        text: Die Sitzungen finden in der Praxis in Köln oder als Fernbehandlung statt – per Zoom oder WhatsApp, bequem von zuhause.
+        text: Die Sitzungen finden in der Praxis in Köln oder als Fernbehandlung statt – per Jitsi oder WhatsApp, bequem von zuhause.
   - typ: preise
     anker: preise
     etikett: Investition
@@ -56,18 +56,26 @@ sektionen:
         punkte:
           - Clearing zu deinem Thema
           - Chakren-Reinigung und -Harmonisierung
-          - Online per Zoom oder WhatsApp
+          - Online per Jitsi oder WhatsApp
         button:
           text: Termin buchen
           link: buchen
         empfohlen: true
     hinweis: Energiearbeit ersetzt keine ärztliche oder psychotherapeutische Diagnose oder Behandlung.
+  - typ: stimmen
+    etikett: Stimmen
+    titel: Wie Klienten es *erleben*
+    stimmen:
+      - text: Ihr vertrauter, ruhiger Tonfall schuf im gewohnten Umfeld eine geschützte Atmosphäre, in der Anspannung weichen durfte. … Themen, die vorher schwere Unruhe und Sorgen auslösten, tragen nun eine spürbare Leichtigkeit in sich.
+        name: Mary H. · Google-Bewertung
+      - text: Aber nicht nur in der Hypnose ist Claudia fantastisch, auch in der Aurenarbeit … spürt sie Dinge, die man nur selbst von sich weiß und eigentlich mit niemandem geteilt hat.
+        name: Stefanie · Google-Bewertung
   - typ: faq
     etikett: Häufige Fragen
     titel: Was du wissen möchtest
     fragen:
       - frage: Funktioniert Energyclearing auch aus der Ferne?
-        antwort: Ja. Energiearbeit ist nicht an einen Ort gebunden. Viele Klienten nutzen die Fernbehandlung per Zoom oder WhatsApp und bleiben dabei ganz entspannt zuhause.
+        antwort: Ja. Energiearbeit ist nicht an einen Ort gebunden. Viele Klienten nutzen die Fernbehandlung per Jitsi oder WhatsApp und bleiben dabei ganz entspannt zuhause.
       - frage: Wie fühle ich mich nach einer Sitzung?
         antwort: Viele Klienten beschreiben sich danach als freier, leichter und klarer. Jeder Mensch erlebt die Sitzung anders – manchmal zeigt sich die Wirkung auch erst in den Tagen danach.
       - frage: Für wen ist Energyclearing besonders geeignet?
