@@ -1,0 +1,10 @@
+{%- from "makros.njk" import etikett, button -%}
+<section class="sec {{ 'bg-warm' if s.hintergrund == 'warm' else 'bg-cream' }}"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="text-block prose">
+    {{ etikett(s.etikett) }}
+    {%- if s.titel %}<h2 class="h2 reveal">{{ s.titel | em | safe }}</h2>{% endif %}
+    {%- if s.hinweis %}<div class="hinweis-box reveal">{{ s.hinweis | absaetze | safe }}</div>{% endif %}
+    <div class="reveal">{{ s.inhalt | richtext | safe }}</div>
+    {%- if s.button and s.button.text %}<div class="mt">{{ button(s.button, "btn-primary", site) }}</div>{% endif %}
+  </div>
+</section>

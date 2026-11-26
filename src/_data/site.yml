@@ -1,0 +1,35 @@
+name: Claudia Mastoras
+untertitel: Hypnose · Coaching · Energiearbeit
+fusszeile_text: Köln & online
+url: https://claudiamastoras.de
+beschreibung: Hypnosecoach und Energiepraktikerin in Köln. Hypnose, Coaching und Energiearbeit – in der Praxis in Köln Lindenthal und online per Zoom.
+buchung_url: https://tidycal.com/claudiamastoras
+buchung_text: Termin buchen
+telefon: 0179 102 11 66
+email: ""
+strasse: Weißhausstr. 23
+plz: "50939"
+ort: Köln
+praxis_hinweis: 3. Etage (mit Aufzug) · KTK – Kölner Therapeuten Kooperation
+menue:
+  - text: Stress
+    link: /stress-management/
+  - text: Abnehmen
+    link: /abnehmen-mit-hypnose/
+  - text: Geburt
+    link: /geburtsvorbereitung/
+  - text: Energyclearing
+    link: /energiearbeit/
+  - text: Über Claudia
+    link: /ueber-mich/
+fusszeile_angebote:
+  - text: Stress & Erschöpfung
+    link: /stress-management/
+  - text: Abnehmen mit Hypnose
+    link: /abnehmen-mit-hypnose/
+  - text: Geburtsvorbereitung
+    link: /geburtsvorbereitung/
+  - text: Energyclearing
+    link: /energiearbeit/
+  - text: Rückführung
+    link: /rueckfuehrung-reinkarnation-durch-hypnose/

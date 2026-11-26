@@ -1,0 +1,17 @@
+{%- from "makros.njk" import button -%}
+<section class="sec bg-cream two-col"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="prose reveal">
+    {%- if s.etikett %}<div class="section-label">{{ s.etikett }}</div>{% endif %}
+    {%- if s.titel %}<h2 class="h2">{{ s.titel | em | safe }}</h2>{% endif %}
+    {{ s.text | richtext | safe }}
+    <div class="mt">{{ button(s.button, "btn-primary", site) }}</div>
+  </div>
+  <div class="benefits-list reveal reveal-delay-1">
+    {%- for p in s.punkte %}
+    <div class="benefit-item">
+      {%- if p.icon %}<span class="benefit-icon">{{ p.icon }}</span>{% endif %}
+      <p>{{ p.text }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

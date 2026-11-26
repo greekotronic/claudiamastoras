@@ -1,0 +1,21 @@
+{%- from "makros.njk" import etikett, button -%}
+<section class="sec bg-cream"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  {%- if s.titel %}<h2 class="h2 reveal">{{ s.titel | em | safe }}</h2>{% endif %}
+  {%- if s.text %}<p class="lead reveal">{{ s.text }}</p>{% endif %}
+  <div class="pricing-grid">
+    {%- for k in s.karten %}
+    <div class="price-card{% if k.empfohlen %} featured{% endif %} reveal reveal-delay-{{ loop.index0 % 3 }}">
+      {%- if k.empfohlen %}<div class="price-badge">Empfohlen</div>{% endif %}
+      <div class="price-label">{{ k.bezeichnung }}</div>
+      <div class="price-amount">{{ k.preis }}</div>
+      {%- if k.einheit %}<div class="price-unit">{{ k.einheit }}</div>{% endif %}
+      <ul class="price-features">
+        {%- for p in k.punkte %}<li><span class="price-check">✓</span> {{ p }}</li>{% endfor %}
+      </ul>
+      {{ button(k.button, "btn-light" if k.empfohlen else "btn-outline", site) }}
+    </div>
+    {%- endfor %}
+  </div>
+  {%- if s.hinweis %}<p class="fine reveal">{{ s.hinweis }}</p>{% endif %}
+</section>

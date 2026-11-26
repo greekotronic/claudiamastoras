@@ -1,0 +1,20 @@
+{%- from "makros.njk" import button, bild -%}
+<section class="about"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="about-image reveal">
+    {{ bild(s.bild, s.bild_alt, "about-img", "Foto Claudia Mastoras") }}
+    <div class="about-frame"></div>
+  </div>
+  <div class="about-content prose reveal reveal-delay-1">
+    {%- if s.etikett %}<div class="section-label">{{ s.etikett }}</div>{% endif %}
+    {%- if s.titel %}<h2 class="h2 gross">{{ s.titel | em | safe }}</h2>{% endif %}
+    {{ s.text | richtext | safe }}
+    {%- if s.zahlen and s.zahlen.length %}
+    <div class="about-stats">
+      {%- for z in s.zahlen %}
+      <div><div class="stat-num">{{ z.zahl }}</div><div class="stat-label">{{ z.text }}</div></div>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+    {{ button(s.button, "btn-primary", site) }}
+  </div>
+</section>

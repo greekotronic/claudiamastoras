@@ -1,0 +1,20 @@
+{#- Ein Button aus {text, link}. Leerer Link oder "buchen" = Buchungsseite -#}
+{% macro button(b, klasse, site) -%}
+{%- if b and b.text -%}
+{%- set ziel = b.link | ziel(site) -%}
+<a href="{{ ziel }}" class="{{ klasse }}"{% if ziel | extern %} target="_blank" rel="noopener"{% endif %}>{{ b.text }}</a>
+{%- endif -%}
+{%- endmacro %}
+
+{#- Kleines Etikett über Überschriften -#}
+{% macro etikett(text, extra) -%}
+{%- if text %}<div class="section-label reveal{{ ' ' + extra if extra }}">{{ text }}</div>{% endif -%}
+{%- endmacro %}
+
+{#- Bild oder Platzhalter -#}
+{% macro bild(src, alt, klasse, platzhalter, sofort) -%}
+<div class="{{ klasse }}">
+  {%- if src %}<img src="{{ src }}" alt="{{ alt }}" loading="{{ 'eager' if sofort else 'lazy' }}">
+  {%- else %}<span class="platzhalter-text">{{ platzhalter or "Foto folgt" }}</span>{% endif %}
+</div>
+{%- endmacro %}

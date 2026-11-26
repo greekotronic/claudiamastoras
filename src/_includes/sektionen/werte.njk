@@ -1,0 +1,13 @@
+<section class="values-strip"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="values-strip-inner">
+    <div class="values-title reveal">{{ s.titel | em | safe }}</div>
+    <div class="values-grid">
+      {%- for w in s.werte %}
+      <div class="value-item reveal reveal-delay-{{ loop.index0 % 4 }}">
+        <h4>{{ w.titel }}</h4>
+        <p>{{ w.text }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

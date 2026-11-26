@@ -1,0 +1,14 @@
+{%- from "makros.njk" import etikett -%}
+<section class="sec bg-dark"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  {%- if s.titel %}<h2 class="h2 schmal reveal">{{ s.titel | em | safe }}</h2>{% endif %}
+  <div class="testimonials-grid">
+    {%- for st in s.stimmen %}
+    <div class="testimonial-card reveal reveal-delay-{{ loop.index0 % 3 }}">
+      <div class="testimonial-stars">★★★★★</div>
+      <p>„{{ st.text }}“</p>
+      <div class="testimonial-author">{{ st.name }}</div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

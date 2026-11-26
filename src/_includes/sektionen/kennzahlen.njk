@@ -1,0 +1,10 @@
+<section class="gold-strip"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="gold-strip-inner">
+    {%- for z in s.zahlen %}
+    <div class="gold-stat reveal reveal-delay-{{ loop.index0 % 4 }}">
+      <div class="gold-stat-num">{{ z.zahl }}</div>
+      <div class="gold-stat-label">{{ z.text }}</div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

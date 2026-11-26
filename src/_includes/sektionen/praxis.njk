@@ -1,0 +1,20 @@
+{%- from "makros.njk" import button, bild -%}
+<section class="sec bg-warm two-col mitte" id="{{ s.anker or 'praxis' }}">
+  <div class="prose reveal">
+    {%- if s.etikett %}<div class="section-label">{{ s.etikett }}</div>{% endif %}
+    {%- if s.titel %}<h2 class="h2">{{ s.titel | em | safe }}</h2>{% endif %}
+    {{ s.text | richtext | safe }}
+    <div class="praxis-details">
+      {%- for o in s.orte %}
+      <div class="praxis-detail">
+        {%- if o.icon %}<span class="praxis-detail-icon">{{ o.icon }}</span>{% endif %}
+        <div><h4>{{ o.titel }}</h4><p>{{ o.text | em | safe }}</p></div>
+      </div>
+      {%- endfor %}
+    </div>
+    {{ button(s.button, "btn-primary", site) }}
+  </div>
+  <div class="reveal reveal-delay-1">
+    {{ bild(s.bild, s.bild_alt, "praxis-img", "Foto der Praxis") }}
+  </div>
+</section>

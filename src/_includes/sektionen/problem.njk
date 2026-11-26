@@ -1,0 +1,26 @@
+{%- from "makros.njk" import etikett -%}
+<section class="sec bg-warm"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  <div class="two-col{% if s.karten_links %} umgekehrt{% endif %}">
+    <div class="prose reveal">
+      {%- if s.titel %}<h2 class="h2">{{ s.titel | em | safe }}</h2>{% endif %}
+      {{ s.text | richtext | safe }}
+      {%- if s.schlagworte and s.schlagworte.length %}
+      <div class="tags">
+        {%- for t in s.schlagworte %}<span class="tag">{{ t }}</span>{% endfor %}
+      </div>
+      {%- endif %}
+    </div>
+    <div class="card-list reveal reveal-delay-1">
+      {%- for k in s.karten %}
+      <div class="line-card">
+        <div class="line-card-top">
+          {%- if k.icon %}<span class="line-card-icon">{{ k.icon }}</span>{% endif %}
+          <h3>{{ k.titel }}</h3>
+        </div>
+        <p>{{ k.text }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

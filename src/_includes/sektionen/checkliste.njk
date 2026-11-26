@@ -1,0 +1,11 @@
+{%- from "makros.njk" import etikett -%}
+<section class="sec bg-warm"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  {%- if s.titel %}<h2 class="h2 reveal">{{ s.titel | em | safe }}</h2>{% endif %}
+  {%- if s.text %}<p class="lead reveal">{{ s.text }}</p>{% endif %}
+  <div class="check-grid">
+    {%- for p in s.punkte %}
+    <div class="ci reveal"><span class="ci-check">✦</span><p>{{ p }}</p></div>
+    {%- endfor %}
+  </div>
+</section>

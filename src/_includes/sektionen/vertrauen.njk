@@ -1,0 +1,17 @@
+<section class="trust"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="trust-stars reveal">
+    <div class="stars">★★★★★</div>
+    <div class="trust-count">{{ s.sterne_text }}</div>
+  </div>
+  {%- if s.zitate and s.zitate.length %}
+  <div class="trust-divider"></div>
+  <div class="trust-quotes">
+    {%- for z in s.zitate %}
+    <div class="trust-quote reveal reveal-delay-{{ loop.index }}">
+      <p>„{{ z.text }}“</p>
+      <span>{{ z.name }}</span>
+    </div>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+</section>

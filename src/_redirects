@@ -1,0 +1,7 @@
+# Weiterleitungen von alten WordPress-Adressen (Cloudflare Pages)
+# Format: alte-adresse  neue-adresse  301
+/stressmanagement-kurs/       /stress-management/#angebote   301
+/geburtsvorbereitung-kurse/   /geburtsvorbereitung/#kurse    301
+/gleichgewichtheben/          /abnehmen-mit-hypnose/         301
+/anfahrt/                     /ueber-mich/#praxis            301
+/termin-vereinbaren/          https://tidycal.com/claudiamastoras   302

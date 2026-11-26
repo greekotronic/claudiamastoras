@@ -1,0 +1,11 @@
+<section class="story-strip bg-dark"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="reveal">
+    {%- if s.etikett %}<div class="section-label">{{ s.etikett }}</div>{% endif %}
+    <h2 class="h2 gross">{{ s.titel | em | safe }}</h2>
+  </div>
+  <div class="story-strip-text prose reveal reveal-delay-1">
+    {{ s.text | richtext | safe }}
+    {%- if s.zitat %}<blockquote class="zitat-hell"><p>{{ s.zitat }}</p></blockquote>{% endif %}
+    {{ s.text2 | richtext | safe }}
+  </div>
+</section>

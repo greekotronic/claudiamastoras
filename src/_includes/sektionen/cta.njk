@@ -1,0 +1,10 @@
+{%- from "makros.njk" import button -%}
+<section class="final-cta bg-dark"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="final-cta-deco"></div>
+  <div class="final-cta-inner reveal">
+    {%- if s.etikett %}<div class="section-label zentriert">{{ s.etikett }}</div>{% endif %}
+    <h2>{{ s.titel | em | safe }}</h2>
+    {%- if s.text %}<p>{{ s.text }}</p>{% endif %}
+    {{ button(s.button, "btn-gold", site) }}
+  </div>
+</section>

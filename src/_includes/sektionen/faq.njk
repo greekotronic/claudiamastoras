@@ -1,0 +1,16 @@
+{%- from "makros.njk" import etikett -%}
+<section class="sec bg-warm"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett or "Häufige Fragen") }}
+  {%- if s.titel %}<h2 class="h2 reveal">{{ s.titel | em | safe }}</h2>{% endif %}
+  <div class="faq-list">
+    {%- for f in s.fragen %}
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <h3>{{ f.frage }}</h3>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">{{ f.antwort | absaetze | safe }}</div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

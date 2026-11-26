@@ -1,0 +1,17 @@
+{%- from "makros.njk" import etikett -%}
+{%- set dunkel = s.hintergrund == "dunkel" -%}
+<section class="sec {{ 'bg-dark' if dunkel else 'bg-warm' }}"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  {%- if s.titel %}<h2 class="h2 schmal reveal">{{ s.titel | em | safe }}</h2>{% endif %}
+  {%- if s.text %}<p class="lead reveal">{{ s.text }}</p>{% endif %}
+  <div class="tile-grid">
+    {%- for k in s.karten %}
+    <div class="tile reveal reveal-delay-{{ loop.index0 % 3 }}">
+      {%- if s.nummern %}<div class="tile-num">{{ loop.index | zweistellig }}</div>{% endif %}
+      {%- if k.icon %}<span class="tile-icon">{{ k.icon }}</span>{% endif %}
+      <h3>{{ k.titel }}</h3>
+      <p>{{ k.text }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

@@ -1,0 +1,12 @@
+{%- from "makros.njk" import button, bild -%}
+<section class="media-strip bg-dark"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="media-content reveal">
+    {%- if s.etikett %}<div class="pill">{{ s.etikett }}</div>{% endif %}
+    {%- if s.titel %}<h2 class="h2 gross">{{ s.titel | em | safe }}</h2>{% endif %}
+    {%- if s.text %}<p>{{ s.text }}</p>{% endif %}
+    {{ button(s.button, "btn-light", site) }}
+  </div>
+  <div class="reveal reveal-delay-1">
+    {{ bild(s.bild, s.bild_alt, "media-img", "Foto Radio Regenbogen") }}
+  </div>
+</section>

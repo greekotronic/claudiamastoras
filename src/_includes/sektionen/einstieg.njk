@@ -1,0 +1,16 @@
+{%- from "makros.njk" import etikett -%}
+<section class="sec bg-cream"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  {%- if s.titel %}<h2 class="h2 schmal reveal">{{ s.titel | em | safe }}</h2>{% endif %}
+  <div class="entry-grid">
+    {%- for k in s.karten %}
+    <a href="{{ k.link or '#' }}" class="entry-card reveal reveal-delay-{{ loop.index0 % 3 }}">
+      <div class="entry-number">{{ loop.index | zweistellig }}</div>
+      {%- if k.icon %}<div class="entry-icon">{{ k.icon }}</div>{% endif %}
+      <h3>{{ k.titel }}</h3>
+      <p>{{ k.text }}</p>
+      <div class="entry-link">Mehr erfahren <span class="entry-arrow">→</span></div>
+    </a>
+    {%- endfor %}
+  </div>
+</section>

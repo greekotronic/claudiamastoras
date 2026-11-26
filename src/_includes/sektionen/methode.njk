@@ -1,0 +1,34 @@
+{%- from "makros.njk" import etikett -%}
+<section class="sec bg-cream"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  <div class="two-col mitte">
+    <div class="prose reveal">
+      {%- if s.titel %}<h2 class="h2">{{ s.titel | em | safe }}</h2>{% endif %}
+      {{ s.text | richtext | safe }}
+      {%- if s.schritte and s.schritte.length %}
+      <div class="method-steps">
+        {%- for st in s.schritte %}
+        <div class="method-step">
+          <div class="step-dot">{{ loop.index }}</div>
+          <div class="method-step-text">
+            <h4>{{ st.titel }}</h4>
+            <p>{{ st.text }}</p>
+          </div>
+        </div>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+    </div>
+    {%- if s.kasten_titel or (s.kasten_punkte and s.kasten_punkte.length) %}
+    <div class="dark-box reveal reveal-delay-1">
+      <h3>{{ s.kasten_titel }}</h3>
+      {%- if s.kasten_untertitel %}<div class="dark-box-sub">{{ s.kasten_untertitel }}</div>{% endif %}
+      <div class="dark-box-points">
+        {%- for p in s.kasten_punkte %}
+        <div class="mvp"><span class="mvp-check">✦</span><p>{{ p }}</p></div>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endif %}
+  </div>
+</section>

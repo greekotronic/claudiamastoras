@@ -1,0 +1,14 @@
+{%- from "makros.njk" import button, bild -%}
+<section class="hero-person"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="hero-content reveal">
+    {%- if s.etikett %}<div class="hero-eyebrow">{{ s.etikett }}</div>{% endif %}
+    <h1>{{ s.titel | em | safe }}</h1>
+    {%- if s.text %}<p class="hero-intro">{{ s.text | em | safe }}</p>{% endif %}
+    {%- if s.zitat %}<div class="hero-quote"><p>{{ s.zitat }}</p></div>{% endif %}
+    {{ button(s.button1, "btn-gold", site) }}
+  </div>
+  <div class="hero-image reveal reveal-delay-1">
+    {{ bild(s.bild, s.bild_alt, "hero-img-box", "Foto folgt", true) }}
+    <div class="hero-frame"></div>
+  </div>
+</section>

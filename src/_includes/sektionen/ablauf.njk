@@ -1,0 +1,27 @@
+{%- from "makros.njk" import etikett -%}
+<section class="sec bg-cream-warm"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  {%- if s.titel %}<h2 class="h2 schmal reveal">{{ s.titel | em | safe }}</h2>{% endif %}
+  {%- if s.stil == "kreise" %}
+  <div class="process-grid">
+    {%- for st in s.schritte %}
+    <div class="process-step reveal reveal-delay-{{ loop.index0 % 4 }}">
+      <div class="step-num">{{ loop.index }}</div>
+      <h3>{{ st.titel }}</h3>
+      <p>{{ st.text }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <div class="process-steps">
+    {%- for st in s.schritte %}
+    <div class="p-step reveal reveal-delay-{{ loop.index0 % 4 }}">
+      <div class="p-step-num">{{ loop.index | zweistellig }}</div>
+      <h3>{{ st.titel }}</h3>
+      <p>{{ st.text }}</p>
+      {%- if st.hinweis %}<span class="p-step-tag">{{ st.hinweis }}</span>{% endif %}
+    </div>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+</section>

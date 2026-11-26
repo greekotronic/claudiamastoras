@@ -1,0 +1,131 @@
+{%- set istStart = page.url == "/" -%}
+{%- set seitenTitel = seo_titel or (titel + " | " + site.name) -%}
+{%- set seitenBeschreibung = seo_beschreibung or site.beschreibung -%}
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ seitenTitel }}</title>
+<meta name="description" content="{{ seitenBeschreibung }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ seitenTitel }}">
+<meta property="og:description" content="{{ seitenBeschreibung }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+{%- if teilen_bild %}
+<meta property="og:image" content="{{ site.url }}{{ teilen_bild }}">
+{%- endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+{%- set faqListe = sektionen | faqs %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": {{ (site.name + " – Hypnose & Coaching") | json | safe }},
+      "description": {{ site.beschreibung | json | safe }},
+      "url": {{ (site.url + "/") | json | safe }},
+      "telephone": {{ site.telefon | telIntl | json | safe }},
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": {{ site.strasse | json | safe }},
+        "addressLocality": {{ site.ort | json | safe }},
+        "postalCode": {{ site.plz | json | safe }},
+        "addressCountry": "DE"
+      }
+    }{% if faqListe.length %},
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {%- for f in faqListe %}
+        {
+          "@type": "Question",
+          "name": {{ f.frage | json | safe }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ (f.antwort | ohneHtml) | json | safe }} }
+        }{% if not loop.last %},{% endif %}
+        {%- endfor %}
+      ]
+    }{% endif %}
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/">Home</a>
+  {%- for m in site.menue %}
+  <a href="{{ m.link }}">{{ m.text }}</a>
+  {%- endfor %}
+  <a href="{{ '' | ziel(site) }}" class="mobile-cta">{{ site.buchung_text }}</a>
+</div>
+
+<nav id="nav">
+  <a href="/" class="nav-logo">{{ site.name }}</a>
+  <ul class="nav-links">
+    {%- for m in site.menue %}
+    <li><a href="{{ m.link }}"{% if page.url == m.link %} class="active"{% endif %}>{{ m.text }}</a></li>
+    {%- endfor %}
+    <li><a href="{{ '' | ziel(site) }}" class="nav-cta">{{ site.buchung_text }}</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+{%- if not istStart %}
+<div class="breadcrumb">
+  <a href="/">Home</a><span>›</span><span>{{ titel }}</span>
+</div>
+{%- endif %}
+
+<main>
+{%- for s in sektionen %}
+  {%- if s and s.typ %}
+  {%- if loop.index0 > 0 and trennlinien %}<div class="gold-divider"></div>{% endif %}
+  {%- set sektionVorlage = "sektionen/" + s.typ + ".njk" %}
+  {% include sektionVorlage %}
+  {%- endif %}
+{%- endfor %}
+{{ content | safe }}
+</main>
+
+<footer>
+  <div>
+    <div class="footer-logo">{{ site.name }}</div>
+    <p class="footer-tagline">{{ site.untertitel }}<br>{{ site.fusszeile_text }}</p>
+  </div>
+  <div class="footer-col">
+    <h4>Angebote</h4>
+    <ul>
+      {%- for a in site.fusszeile_angebote %}
+      <li><a href="{{ a.link }}">{{ a.text }}</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+  <div class="footer-col">
+    <h4>Kontakt</h4>
+    <ul>
+      <li><a href="/ueber-mich/#praxis">{{ site.strasse }}, {{ site.plz }} {{ site.ort }}</a></li>
+      <li><a href="tel:{{ site.telefon | tel }}">{{ site.telefon }}</a></li>
+      {%- if site.email %}<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{% endif %}
+      <li><a href="{{ '' | ziel(site) }}">{{ site.buchung_text }}</a></li>
+      <li><a href="/impressum/">Impressum</a></li>
+      <li><a href="/datenschutz/">Datenschutz</a></li>
+    </ul>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <span>© {{ "" | jahr }} {{ site.name }} · Praxis für Hypnose {{ site.ort }}</span>
+  <span>{{ titel }}</span>
+</div>
+
+<script src="/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{%- from "makros.njk" import button -%}
+<section class="hero-start"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  <div class="hero-bg"></div>
+  <div class="hero-decoration"></div>
+  <div class="hero-content">
+    {%- if s.etikett %}
+    <div class="badge"><span class="badge-dot"></span>{{ s.etikett }}</div>
+    {%- endif %}
+    <h1>{{ s.titel | em | safe }}</h1>
+    {%- if s.text %}<p class="hero-sub">{{ s.text | em | safe }}</p>{% endif %}
+    <div class="hero-buttons">
+      {{ button(s.button1, "btn-primary", site) }}
+      {{ button(s.button2, "btn-secondary", site) }}
+    </div>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div>Entdecken</div>
+</section>

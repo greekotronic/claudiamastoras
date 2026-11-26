@@ -1,0 +1,25 @@
+{%- from "makros.njk" import etikett -%}
+<section class="sec bg-warm"{% if s.anker %} id="{{ s.anker }}"{% endif %}>
+  {{ etikett(s.etikett) }}
+  <div class="story-grid">
+    <div class="story-timeline reveal">
+      {%- for z in s.zeitleiste %}
+      <div class="timeline-item">
+        <div class="timeline-dot">{{ z.icon }}</div>
+        <div class="timeline-text"><h4>{{ z.titel }}</h4><span>{{ z.text }}</span></div>
+      </div>
+      {%- endfor %}
+    </div>
+    <div>
+      {%- for k in s.kapitel %}
+      <div class="chapter prose reveal">
+        {%- if k.etikett %}<div class="chapter-label">{{ k.etikett }}</div>{% endif %}
+        <h2>{{ k.titel | em | safe }}</h2>
+        {{ k.text | richtext | safe }}
+        {%- if k.zitat %}<blockquote class="zitat-karte"><p>{{ k.zitat }}</p></blockquote>{% endif %}
+        {{ k.text2 | richtext | safe }}
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
