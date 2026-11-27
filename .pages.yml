@@ -1,0 +1,1381 @@
+# Pages CMS Konfiguration – https://pagescms.org/docs/
+media:
+- name: bilder
+  label: Bilder
+  input: src/bilder
+  output: /bilder
+content:
+- name: seiten
+  label: Seiten
+  type: collection
+  path: src/seiten
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    primary: titel
+    fields:
+    - titel
+    - adresse
+  fields:
+  - name: titel
+    label: Seitenname
+    type: string
+    description: Erscheint im Brotkrumen-Pfad und im Browser-Tab
+    required: true
+  - name: adresse
+    label: Adresse (URL)
+    type: string
+    description: Nur Kleinbuchstaben und Bindestriche, z. B. "hypnose-raucherentwoehnung" → claudiamastoras.de/hypnose-raucherentwoehnung/. Startseite = "/"
+    required: true
+  - name: seo_titel
+    label: Google-Titel
+    type: string
+    description: Optional. Max. ca. 60 Zeichen
+  - name: seo_beschreibung
+    label: Google-Beschreibung
+    type: text
+    description: Optional. Max. ca. 155 Zeichen
+  - name: leistung
+    label: Leistung (für Google)
+    type: string
+    description: Optional. Name des Angebots, z. B. "Abnehmen mit Hypnose". Erzeugt Angebotsdaten für Google inkl. Preise.
+  - name: entwurf
+    label: Entwurf (nicht veröffentlichen)
+    type: boolean
+    description: Solange aktiviert, erscheint die Seite nicht online
+  - name: trennlinien
+    label: Goldene Trennlinien zwischen Abschnitten
+    type: boolean
+  - name: sektionen
+    label: Abschnitte
+    type: block
+    blockKey: typ
+    list:
+      collapsible: true
+    blocks:
+    - name: hero_seite
+      label: Kopfbereich Angebotsseite
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Einleitung
+        type: text
+      - name: bild
+        label: Bild
+        type: image
+      - name: bild_alt
+        label: Bildbeschreibung
+        type: string
+        description: Kurz beschreiben, was zu sehen ist (wichtig für Google)
+      - name: button1
+        label: Button 1 (grün)
+        type: object
+        fields:
+        - name: text
+          label: Beschriftung
+          type: string
+          description: Leer = kein Button
+        - name: link
+          label: Link
+          type: string
+          description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+      - name: button2
+        label: Button 2 (Umriss)
+        type: object
+        fields:
+        - name: text
+          label: Beschriftung
+          type: string
+          description: Leer = kein Button
+        - name: link
+          label: Link
+          type: string
+          description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: hero_start
+      label: Kopfbereich Startseite
+      fields:
+      - name: etikett
+        label: Abzeichen
+        type: string
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Untertitel
+        type: text
+      - name: button1
+        label: Button 1
+        type: object
+        fields:
+        - name: text
+          label: Beschriftung
+          type: string
+          description: Leer = kein Button
+        - name: link
+          label: Link
+          type: string
+          description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+      - name: button2
+        label: Button 2
+        type: object
+        fields:
+        - name: text
+          label: Beschriftung
+          type: string
+          description: Leer = kein Button
+        - name: link
+          label: Link
+          type: string
+          description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+      - name: video_id
+        label: YouTube-Video (optional)
+        type: string
+        description: Nur die Video-ID, z. B. GbYEsuY3MQk aus youtube.com/watch?v=GbYEsuY3MQk
+      - name: video_bild
+        label: Vorschaubild für das Video
+        type: image
+      - name: video_titel
+        label: Titel auf dem Vorschaubild
+        type: string
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: hero_person
+      label: Kopfbereich Über mich
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Einleitung
+        type: text
+      - name: zitat
+        label: Zitat
+        type: text
+      - name: bild
+        label: Bild
+        type: image
+      - name: bild_alt
+        label: Bildbeschreibung
+        type: string
+        description: Kurz beschreiben, was zu sehen ist (wichtig für Google)
+      - name: button1
+        label: Button
+        type: object
+        fields:
+        - name: text
+          label: Beschriftung
+          type: string
+          description: Leer = kein Button
+        - name: link
+          label: Link
+          type: string
+          description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: problem
+      label: Text + Karten (z. B. „Erkennst du dich wieder?“)
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: rich-text
+        options:
+          format: html
+          media: false
+      - name: schlagworte
+        label: Schlagworte
+        type: string
+        list:
+          collapsible: true
+      - name: karten
+        label: Karten
+        type: object
+        fields:
+        - name: icon
+          label: Symbol
+          type: string
+          description: Ein Emoji, z. B. 🌿
+        - name: titel
+          label: Titel
+          type: string
+        - name: text
+          label: Text
+          type: text
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titel}'
+      - name: karten_links
+        label: Karten links anzeigen
+        type: boolean
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: methode
+      label: Methode (Text, Schritte, grüner Kasten)
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: rich-text
+        options:
+          format: html
+          media: false
+      - name: schritte
+        label: Schritte
+        type: object
+        fields:
+        - name: titel
+          label: Titel
+          type: string
+        - name: text
+          label: Text
+          type: text
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titel}'
+      - name: kasten_titel
+        label: 'Kasten: Titel'
+        type: string
+      - name: kasten_untertitel
+        label: 'Kasten: Untertitel'
+        type: string
+      - name: kasten_punkte
+        label: 'Kasten: Punkte'
+        type: string
+        list:
+          collapsible: true
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: ablauf
+      label: Ablauf in Schritten
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: stil
+        label: Darstellung
+        type: select
+        options:
+          values:
+          - name: karten
+            label: 4 Karten nebeneinander
+          - name: kreise
+            label: Goldene Kreise (3 Schritte)
+      - name: schritte
+        label: Schritte
+        type: object
+        fields:
+        - name: titel
+          label: Titel
+          type: string
+        - name: text
+          label: Text
+          type: text
+        - name: hinweis
+          label: Kleiner goldener Hinweis
+          type: string
+          description: z. B. „Kostenlos“
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titel}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: preise
+      label: Preise
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: text
+      - name: karten
+        label: Preiskarten
+        type: object
+        fields:
+        - name: bezeichnung
+          label: Bezeichnung
+          type: string
+        - name: preis
+          label: Preis
+          type: string
+          description: z. B. 320 €
+        - name: einheit
+          label: Zusatz unter dem Preis
+          type: string
+          description: z. B. 2 bis 2,5 Stunden
+        - name: punkte
+          label: Leistungen
+          type: string
+          list:
+            collapsible: true
+        - name: button
+          label: Button
+          type: object
+          fields:
+          - name: text
+            label: Beschriftung
+            type: string
+            description: Leer = kein Button
+          - name: link
+            label: Link
+            type: string
+            description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+        - name: empfohlen
+          label: Als „Empfohlen“ hervorheben
+          type: boolean
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.bezeichnung} – {fields.preis}'
+      - name: hinweis
+        label: Kleingedrucktes
+        type: text
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: angebote
+      label: Angebotskarten (Kurse, Optionen)
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: text
+      - name: hintergrund
+        label: Hintergrund
+        type: select
+        options:
+          values:
+          - name: hell
+            label: Hell
+          - name: dunkel
+            label: Dunkelgrün
+      - name: karten
+        label: Karten
+        type: object
+        fields:
+        - name: abzeichen
+          label: Abzeichen
+          type: string
+        - name: titel
+          label: Titel
+          type: string
+        - name: text
+          label: Text
+          type: text
+        - name: punkte
+          label: Punkte
+          type: string
+          list:
+            collapsible: true
+        - name: button
+          label: Button
+          type: object
+          fields:
+          - name: text
+            label: Beschriftung
+            type: string
+            description: Leer = kein Button
+          - name: link
+            label: Link
+            type: string
+            description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+        - name: hervorgehoben
+          label: Hervorheben
+          type: boolean
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titel}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: kacheln
+      label: Kacheln (3 pro Reihe)
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: text
+      - name: hintergrund
+        label: Hintergrund
+        type: select
+        options:
+          values:
+          - name: hell
+            label: Hell
+          - name: dunkel
+            label: Dunkelgrün
+      - name: nummern
+        label: Große Nummern anzeigen
+        type: boolean
+      - name: karten
+        label: Kacheln
+        type: object
+        fields:
+        - name: icon
+          label: Symbol
+          type: string
+          description: Ein Emoji, z. B. 🌿
+        - name: titel
+          label: Titel
+          type: string
+        - name: text
+          label: Text
+          type: text
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titel}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: checkliste
+      label: Checkliste (2 Spalten)
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: text
+      - name: punkte
+        label: Punkte
+        type: string
+        list:
+          collapsible: true
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: vorteile
+      label: Vorteile (Text + Liste)
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: rich-text
+        options:
+          format: html
+          media: false
+      - name: button
+        label: Button
+        type: object
+        fields:
+        - name: text
+          label: Beschriftung
+          type: string
+          description: Leer = kein Button
+        - name: link
+          label: Link
+          type: string
+          description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+      - name: punkte
+        label: Vorteile
+        type: object
+        fields:
+        - name: icon
+          label: Symbol
+          type: string
+          description: Ein Emoji, z. B. 🌿
+        - name: text
+          label: Text
+          type: string
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.text}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: kennzahlen
+      label: Goldener Zahlen-Streifen
+      fields:
+      - name: zahlen
+        label: Zahlen
+        type: object
+        fields:
+        - name: zahl
+          label: Zahl
+          type: string
+          description: z. B. 10+
+        - name: text
+          label: Beschriftung
+          type: string
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.zahl} {fields.text}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: geschichte
+      label: Persönliche Geschichte (grüner Streifen)
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text vor dem Zitat
+        type: rich-text
+        options:
+          format: html
+          media: false
+      - name: zitat
+        label: Zitat
+        type: text
+      - name: text2
+        label: Text nach dem Zitat
+        type: rich-text
+        options:
+          format: html
+          media: false
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: stimmen
+      label: Kundenstimmen
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: stimmen
+        label: Stimmen
+        type: object
+        fields:
+        - name: text
+          label: Bewertung
+          type: text
+          description: Nur echte Bewertungen verwenden!
+        - name: name
+          label: Name & Ort
+          type: string
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.name}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: vertrauen
+      label: Bewertungs-Streifen (Startseite)
+      fields:
+      - name: sterne_text
+        label: Text unter den Sternen
+        type: string
+      - name: zitate
+        label: Zitate
+        type: object
+        fields:
+        - name: text
+          label: Bewertung
+          type: text
+          description: Nur echte Bewertungen verwenden!
+        - name: name
+          label: Name & Ort
+          type: string
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.name}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: einstieg
+      label: Einstiegs-Karten mit Link
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: karten
+        label: Karten
+        type: object
+        fields:
+        - name: icon
+          label: Symbol
+          type: string
+          description: Ein Emoji, z. B. 🌿
+        - name: titel
+          label: Titel
+          type: string
+        - name: text
+          label: Text
+          type: text
+        - name: link
+          label: Link
+          type: string
+          description: z. B. /stress-management/
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titel}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: ueber_teaser
+      label: Über Claudia (Kurzvorstellung)
+      fields:
+      - name: bild
+        label: Bild
+        type: image
+      - name: bild_alt
+        label: Bildbeschreibung
+        type: string
+        description: Kurz beschreiben, was zu sehen ist (wichtig für Google)
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: rich-text
+        options:
+          format: html
+          media: false
+      - name: zahlen
+        label: Zahlen
+        type: object
+        fields:
+        - name: zahl
+          label: Zahl
+          type: string
+        - name: text
+          label: Beschriftung
+          type: string
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.zahl} {fields.text}'
+      - name: button
+        label: Button
+        type: object
+        fields:
+        - name: text
+          label: Beschriftung
+          type: string
+          description: Leer = kein Button
+        - name: link
+          label: Link
+          type: string
+          description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: medien
+      label: Medien / Video (grüner Streifen)
+      fields:
+      - name: etikett
+        label: Abzeichen
+        type: string
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: text
+      - name: button
+        label: Button
+        type: object
+        fields:
+        - name: text
+          label: Beschriftung
+          type: string
+          description: Leer = kein Button
+        - name: link
+          label: Link
+          type: string
+          description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+      - name: bild
+        label: Bild bzw. Vorschaubild
+        type: image
+      - name: bild_alt
+        label: Bildbeschreibung
+        type: string
+        description: Kurz beschreiben, was zu sehen ist (wichtig für Google)
+      - name: video_id
+        label: YouTube-Video (optional)
+        type: string
+        description: Nur die Video-ID. Dann wird das Bild als Vorschau mit Play-Button gezeigt
+      - name: video_start
+        label: Video-Start (Sekunden)
+        type: number
+      - name: video_titel
+        label: Titel auf dem Vorschaubild
+        type: string
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: kapitel
+      label: Lebensgeschichte (Zeitleiste + Kapitel)
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: zeitleiste
+        label: Zeitleiste
+        type: object
+        fields:
+        - name: icon
+          label: Symbol
+          type: string
+          description: Ein Emoji, z. B. 🌿
+        - name: titel
+          label: Titel
+          type: string
+        - name: text
+          label: Untertitel
+          type: string
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titel}'
+      - name: kapitel
+        label: Kapitel
+        type: object
+        fields:
+        - name: etikett
+          label: Kapitel-Nr.
+          type: string
+        - name: titel
+          label: Überschrift
+          type: text
+          description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+        - name: text
+          label: Text
+          type: rich-text
+          options:
+            format: html
+            media: false
+        - name: zitat
+          label: Zitat (optional)
+          type: text
+        - name: text2
+          label: Text nach dem Zitat (optional)
+          type: rich-text
+          options:
+            format: html
+            media: false
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.etikett}: {fields.titel}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: werdegang
+      label: Werdegang / Qualifikationen
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: text
+      - name: eintraege
+        label: Einträge
+        type: object
+        fields:
+        - name: zeit
+          label: Zeitpunkt
+          type: string
+          description: z. B. April 2018
+        - name: titel
+          label: Titel
+          type: string
+        - name: zusatz
+          label: Zusatz (optional)
+          type: string
+          description: z. B. Ausbildungsinstitut
+        - name: link
+          label: Link (optional)
+          type: string
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.zeit}: {fields.titel}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: werte
+      label: Werte (goldener Streifen)
+      fields:
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: werte
+        label: Werte
+        type: object
+        fields:
+        - name: titel
+          label: Titel
+          type: string
+        - name: text
+          label: Text
+          type: text
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titel}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: praxis
+      label: Praxis & Anfahrt
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: rich-text
+        options:
+          format: html
+          media: false
+      - name: orte
+        label: Orte
+        type: object
+        fields:
+        - name: icon
+          label: Symbol
+          type: string
+          description: Ein Emoji, z. B. 🌿
+        - name: titel
+          label: Titel
+          type: string
+        - name: text
+          label: Text
+          type: text
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titel}'
+      - name: button
+        label: Button
+        type: object
+        fields:
+        - name: text
+          label: Beschriftung
+          type: string
+          description: Leer = kein Button
+        - name: link
+          label: Link
+          type: string
+          description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+      - name: bild
+        label: Bild
+        type: image
+      - name: bild_alt
+        label: Bildbeschreibung
+        type: string
+        description: Kurz beschreiben, was zu sehen ist (wichtig für Google)
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: faq
+      label: Häufige Fragen
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: fragen
+        label: Fragen
+        type: object
+        fields:
+        - name: frage
+          label: Frage
+          type: string
+        - name: antwort
+          label: Antwort
+          type: text
+          description: Leerzeile = neuer Absatz
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.frage}'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: text
+      label: Freier Text
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: hinweis
+        label: Hinweis-Kasten (optional)
+        type: text
+      - name: inhalt
+        label: Inhalt
+        type: rich-text
+        options:
+          format: html
+          media: false
+      - name: button
+        label: Button
+        type: object
+        fields:
+        - name: text
+          label: Beschriftung
+          type: string
+          description: Leer = kein Button
+        - name: link
+          label: Link
+          type: string
+          description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+      - name: hintergrund
+        label: Hintergrund
+        type: select
+        options:
+          values:
+          - name: hell
+            label: Hell
+          - name: warm
+            label: Warm
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: kontakt
+      label: Kontakt (Daten + Formular)
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: rich-text
+        options:
+          format: html
+          media: false
+      - name: anfahrt
+        label: Anfahrt (optional)
+        type: text
+      - name: karte_titel
+        label: 'Kasten rechts: Überschrift'
+        type: string
+      - name: karte_text
+        label: 'Kasten rechts: Text'
+        type: text
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: artikelliste
+      label: 'Ratgeber: Artikelliste'
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: text
+      - name: anzahl
+        label: Anzahl (leer = alle)
+        type: number
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: presse
+      label: Presse & Profile
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: text
+      - name: eintraege
+        label: Presseartikel / Videos
+        type: object
+        fields:
+        - name: quelle
+          label: Quelle
+          type: string
+          description: z. B. Radio Regenbogen
+        - name: datum
+          label: Datum
+          type: string
+        - name: titel
+          label: Titel
+          type: string
+        - name: link
+          label: Link
+          type: string
+        - name: linktext
+          label: Linktext
+          type: string
+          description: z. B. Artikel lesen
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.quelle}: {fields.titel}'
+      - name: profile_zeigen
+        label: Social-Media-Profile anzeigen
+        type: boolean
+        description: Zeigt die Profile aus den Einstellungen als Buttons
+      - name: profile_titel
+        label: Überschrift über den Profilen
+        type: string
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+    - name: cta
+      label: Abschluss „Bereit?“
+      fields:
+      - name: etikett
+        label: Kleine Überschrift
+        type: string
+        description: Goldene Zeile über der Überschrift
+      - name: titel
+        label: Überschrift
+        type: text
+        description: '*Wort* = kursiv & farbig hervorgehoben. Neue Zeile = Zeilenumbruch.'
+      - name: text
+        label: Text
+        type: text
+      - name: button
+        label: Button
+        type: object
+        fields:
+        - name: text
+          label: Beschriftung
+          type: string
+          description: Leer = kein Button
+        - name: link
+          label: Link
+          type: string
+          description: 'Leer lassen oder "buchen" = Buchungsseite (TidyCal). Sonst z. B. /ueber-mich/ , #preise oder https://…'
+      - name: anker
+        label: Sprungmarke (optional)
+        type: string
+        description: 'z. B. "preise" – dann führt ein Link auf #preise genau hierher'
+- name: ratgeber
+  label: Ratgeber
+  type: collection
+  path: src/ratgeber
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  view:
+    primary: titel
+    fields:
+    - titel
+    - datum
+    - entwurf
+    sort:
+    - datum
+  fields:
+  - name: layout
+    label: Layout
+    type: string
+    hidden: true
+    default: artikel.njk
+  - name: titel
+    label: Überschrift
+    type: string
+    required: true
+  - name: adresse
+    label: Adresse (URL)
+    type: string
+    description: z. B. "hypnose-bei-pruefungsangst" → claudiamastoras.de/ratgeber/hypnose-bei-pruefungsangst/
+    required: true
+  - name: datum
+    label: Veröffentlicht am
+    type: date
+    required: true
+  - name: aktualisiert
+    label: Aktualisiert am (optional)
+    type: date
+  - name: seo_titel
+    label: Google-Titel
+    type: string
+    description: Optional. Max. ca. 60 Zeichen
+  - name: seo_beschreibung
+    label: Kurzbeschreibung
+    type: text
+    description: Erscheint in der Übersicht, unter der Überschrift und bei Google. Max. ca. 155 Zeichen
+  - name: bild
+    label: Titelbild (optional)
+    type: image
+  - name: bild_alt
+    label: Bildbeschreibung
+    type: string
+  - name: entwurf
+    label: Entwurf (nicht veröffentlichen)
+    type: boolean
+  - name: body
+    label: Text
+    type: rich-text
+    options:
+      format: markdown
+      media: bilder
+    description: Zwischenüberschriften als „Überschrift 2“ formatieren
+- name: einstellungen
+  label: Einstellungen
+  type: file
+  path: src/_data/site.yml
+  format: yaml
+  fields:
+  - name: name
+    label: Name
+    type: string
+  - name: untertitel
+    label: Untertitel (Fußzeile)
+    type: string
+  - name: fusszeile_text
+    label: Zusatz Fußzeile
+    type: string
+  - name: url
+    label: Website-Adresse
+    type: string
+  - name: beschreibung
+    label: Standard-Beschreibung für Google
+    type: text
+  - name: buchung_url
+    label: Buchungslink (TidyCal)
+    type: string
+    description: Alle „Termin buchen“-Buttons führen hierhin
+  - name: buchung_text
+    label: Text des Buchungsbuttons
+    type: string
+  - name: telefon
+    label: Telefon
+    type: string
+  - name: email
+    label: E-Mail
+    type: string
+  - name: strasse
+    label: Straße
+    type: string
+  - name: plz
+    label: PLZ
+    type: string
+  - name: ort
+    label: Ort
+    type: string
+  - name: praxis_hinweis
+    label: Praxis-Hinweis
+    type: string
+  - name: menue
+    label: Hauptmenü
+    type: object
+    fields:
+    - name: text
+      label: Text
+      type: string
+    - name: link
+      label: Link
+      type: string
+      description: z. B. /stress-management/
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.text}'
+  - name: profile
+    label: Profile (Instagram, Google usw.)
+    type: object
+    fields:
+    - name: name
+      label: Name
+      type: string
+    - name: url
+      label: Link
+      type: string
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.name}'
+  - name: qualifikationen
+    label: Qualifikationen (für Google)
+    type: string
+    list:
+      collapsible: true
+  - name: erreichbarkeit
+    label: Erreichbarkeit
+    type: text
+    description: z. B. Mo–Fr 9–18 Uhr
+  - name: whatsapp
+    label: WhatsApp-Nummer
+    type: string
+    description: Nur Ziffern mit Ländervorwahl, z. B. 491791021166. Leer = kein WhatsApp-Link
+  - name: fusszeile_angebote
+    label: 'Fußzeile: Angebote'
+    type: object
+    fields:
+    - name: text
+      label: Text
+      type: string
+    - name: link
+      label: Link
+      type: string
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.text}'
+  - name: fusszeile_infos
+    label: 'Fußzeile: Infos'
+    type: object
+    fields:
+    - name: text
+      label: Text
+      type: string
+    - name: link
+      label: Link
+      type: string
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.text}'
